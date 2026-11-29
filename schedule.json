@@ -417,15 +417,15 @@
      "s": "10:25",
      "e": "11:15",
      "c": "keluarga",
-     "t": "Berangkat, jemput anak pertama",
-     "n": "Paling lambat berangkat 10.30.",
+     "t": "Berangkat, jemput Nuha (pulang 11.00)",
+     "n": "Berangkat paling lambat 10.30.",
      "d": [
-      "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-      "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+      "Berangkat paling lambat 10.30, jemput Nuha dan Fatimah jam 11.00.",
+      "Di jalan: dengarkan podcast Speaking Confidence atau tilawah murottal."
      ],
      "p": [
-      "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-      "Bergantian dengan kajian kalau sedang ingin."
+      "Dengarkan cerita sekolah mereka di mobil. Ini waktu berharga.",
+      "Tiba di rumah sekitar 11.30."
      ]
     },
     {
@@ -433,20 +433,18 @@
      "e": "12:15",
      "c": "ringan",
      "t": "Menunggu di rumah orang tua",
-     "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
+     "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
      "d": [
       "Sholat Zuhur di sini kalau waktunya sudah masuk.",
       "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
       "Tilawah pribadi 15–20 menit.",
       "Balas pesan klien dan kirim kabar progres pagi tadi.",
       "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-      "Kumpulkan referensi desain untuk tugas besok.",
-      "Admin: invoice dan jadwal meeting.",
-      "Catat ide konten atau perbaikan produk."
+      "Admin: invoice dan jadwal meeting."
      ],
      "p": [
       "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-      "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
+      "Fatimah pulang 11.30. Pasang alarm supaya tidak telat.",
       "Bawa charger dan headset."
      ]
     },
@@ -454,10 +452,10 @@
      "s": "12:15",
      "e": "12:45",
      "c": "keluarga",
-     "t": "Jemput anak ketiga & pulang",
-     "n": "",
+     "t": "Jemput Faruq & pulang (jika giliran)",
+     "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja.",
      "d": [
-      "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
+      "Jemput Faruq jam 12.15 kalau giliran Anda, lalu pulang bersama semua anak."
      ],
      "p": [
       "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
@@ -758,7 +756,7 @@
      "e": "10:25",
      "c": "keluarga",
      "t": "Bersiap berangkat",
-     "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an.",
+     "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil. Bawa laptop, charger, dan perlengkapan adik.",
      "d": [
       "Toilet, cuci muka atau wudhu, ganti baju.",
       "Panaskan mobil.",
@@ -771,52 +769,45 @@
     },
     {
      "s": "10:25",
-     "e": "11:15",
+     "e": "11:00",
      "c": "keluarga",
-     "t": "Berangkat, jemput anak pertama",
-     "n": "Paling lambat berangkat 10.30.",
+     "t": "Berangkat, antar adik therapy",
+     "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek.",
      "d": [
-      "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-      "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+      "Berangkat paling lambat 10.30 mengantar adik therapy jam 11.00.",
+      "Bawa laptop, charger, dan perlengkapan adik."
      ],
      "p": [
-      "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-      "Bergantian dengan kajian kalau sedang ingin."
+      "Nuha dan Fatimah dijemput kakek. Pastikan kakek sudah dikabari."
      ]
     },
     {
-     "s": "11:15",
-     "e": "12:15",
-     "c": "ringan",
-     "t": "Menunggu di rumah orang tua",
-     "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
+     "s": "11:00",
+     "e": "12:00",
+     "c": "deep",
+     "t": "Menunggu adik therapy: deep work atau kerja ringan",
+     "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
      "d": [
-      "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-      "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-      "Tilawah pribadi 15–20 menit.",
-      "Balas pesan klien dan kirim kabar progres pagi tadi.",
-      "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-      "Kumpulkan referensi desain untuk tugas besok.",
-      "Admin: invoice dan jadwal meeting.",
-      "Catat ide konten atau perbaikan produk."
+      "Pilih satu target: deep work kalau tempat tenang, kerja ringan kalau ramai.",
+      "Kerja ringan: balas pesan klien, admin, lamaran kerja, merapikan file."
      ],
      "p": [
-      "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-      "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
-      "Bawa charger dan headset."
+      "Pakai headset dan HP senyap.",
+      "Selesai 12.00, jangan mulai tugas baru yang tidak bisa dihentikan."
      ]
     },
     {
-     "s": "12:15",
+     "s": "12:00",
      "e": "12:45",
      "c": "keluarga",
-     "t": "Jemput anak ketiga & pulang",
-     "n": "",
+     "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15).",
      "d": [
-      "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
+      "Antar adik pulang, jemput Faruq 12.15 kalau giliran Anda.",
+      "Tiba di rumah sekitar 12.30 (12.45 kalau jemput Faruq)."
      ],
      "p": [
-      "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
+      "Minum air dan ke toilet sebelum menyetir."
      ]
     },
     {
@@ -1111,15 +1102,15 @@
      "s": "10:25",
      "e": "11:15",
      "c": "keluarga",
-     "t": "Berangkat, jemput anak pertama",
-     "n": "Paling lambat berangkat 10.30.",
+     "t": "Berangkat, jemput Nuha (pulang 11.00)",
+     "n": "Berangkat paling lambat 10.30.",
      "d": [
-      "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-      "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+      "Berangkat paling lambat 10.30, jemput Nuha dan Fatimah jam 11.00.",
+      "Di jalan: dengarkan podcast Speaking Confidence atau tilawah murottal."
      ],
      "p": [
-      "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-      "Bergantian dengan kajian kalau sedang ingin."
+      "Dengarkan cerita sekolah mereka di mobil. Ini waktu berharga.",
+      "Tiba di rumah sekitar 11.30."
      ]
     },
     {
@@ -1127,20 +1118,18 @@
      "e": "12:15",
      "c": "ringan",
      "t": "Menunggu di rumah orang tua",
-     "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
+     "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
      "d": [
       "Sholat Zuhur di sini kalau waktunya sudah masuk.",
       "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
       "Tilawah pribadi 15–20 menit.",
       "Balas pesan klien dan kirim kabar progres pagi tadi.",
       "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-      "Kumpulkan referensi desain untuk tugas besok.",
-      "Admin: invoice dan jadwal meeting.",
-      "Catat ide konten atau perbaikan produk."
+      "Admin: invoice dan jadwal meeting."
      ],
      "p": [
       "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-      "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
+      "Fatimah pulang 11.30. Pasang alarm supaya tidak telat.",
       "Bawa charger dan headset."
      ]
     },
@@ -1148,10 +1137,10 @@
      "s": "12:15",
      "e": "12:45",
      "c": "keluarga",
-     "t": "Jemput anak ketiga & pulang",
-     "n": "",
+     "t": "Jemput Faruq & pulang (jika giliran)",
+     "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja.",
      "d": [
-      "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
+      "Jemput Faruq jam 12.15 kalau giliran Anda, lalu pulang bersama semua anak."
      ],
      "p": [
       "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
@@ -1473,7 +1462,7 @@
      "e": "10:25",
      "c": "keluarga",
      "t": "Bersiap berangkat",
-     "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an.",
+     "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil. Bawa laptop, charger, dan perlengkapan adik.",
      "d": [
       "Toilet, cuci muka atau wudhu, ganti baju.",
       "Panaskan mobil.",
@@ -1486,52 +1475,45 @@
     },
     {
      "s": "10:25",
-     "e": "11:15",
+     "e": "11:00",
      "c": "keluarga",
-     "t": "Berangkat, jemput anak pertama",
-     "n": "Paling lambat berangkat 10.30.",
+     "t": "Berangkat, antar adik therapy",
+     "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek.",
      "d": [
-      "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-      "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+      "Berangkat paling lambat 10.30 mengantar adik therapy jam 11.00.",
+      "Bawa laptop, charger, dan perlengkapan adik."
      ],
      "p": [
-      "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-      "Bergantian dengan kajian kalau sedang ingin."
+      "Nuha dan Fatimah dijemput kakek. Pastikan kakek sudah dikabari."
      ]
     },
     {
-     "s": "11:15",
-     "e": "12:15",
-     "c": "ringan",
-     "t": "Menunggu di rumah orang tua",
-     "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
+     "s": "11:00",
+     "e": "12:00",
+     "c": "deep",
+     "t": "Menunggu adik therapy: deep work atau kerja ringan",
+     "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
      "d": [
-      "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-      "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-      "Tilawah pribadi 15–20 menit.",
-      "Balas pesan klien dan kirim kabar progres pagi tadi.",
-      "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-      "Kumpulkan referensi desain untuk tugas besok.",
-      "Admin: invoice dan jadwal meeting.",
-      "Catat ide konten atau perbaikan produk."
+      "Pilih satu target: deep work kalau tempat tenang, kerja ringan kalau ramai.",
+      "Kerja ringan: balas pesan klien, admin, lamaran kerja, merapikan file."
      ],
      "p": [
-      "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-      "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
-      "Bawa charger dan headset."
+      "Pakai headset dan HP senyap.",
+      "Selesai 12.00, jangan mulai tugas baru yang tidak bisa dihentikan."
      ]
     },
     {
-     "s": "12:15",
+     "s": "12:00",
      "e": "12:45",
      "c": "keluarga",
-     "t": "Jemput anak ketiga & pulang",
-     "n": "",
+     "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15).",
      "d": [
-      "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
+      "Antar adik pulang, jemput Faruq 12.15 kalau giliran Anda.",
+      "Tiba di rumah sekitar 12.30 (12.45 kalau jemput Faruq)."
      ],
      "p": [
-      "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
+      "Minum air dan ke toilet sebelum menyetir."
      ]
     },
     {
@@ -1631,7 +1613,7 @@
     },
     {
      "s": "17:30",
-     "e": "19:15",
+     "e": "19:00",
      "c": "ibadah",
      "t": "Maghrib, makan malam, Isya berjamaah",
      "n": "Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
@@ -1645,18 +1627,13 @@
      ]
     },
     {
-     "s": "19:30",
+     "s": "19:00",
      "e": "20:15",
-     "c": "tilawati",
-     "t": "Tilawati malam, sesi 1",
-     "n": "",
-     "d": [
-      "Mengoreksi bacaan peserta program Tilawati."
-     ],
-     "p": [
-      "Siapkan daftar peserta sebelum mulai.",
-      "Minum air putih di sela giliran peserta."
-     ]
+     "c": "ibadah",
+     "t": "Mengisi kelas fiqih",
+     "n": "Rutin setiap Kamis malam, 19.00–20.15.",
+     "d": [],
+     "p": []
     },
     {
      "s": "20:15",
@@ -1828,12 +1805,13 @@
      "s": "09:00",
      "e": "10:30",
      "c": "keluarga",
-     "t": "Jemput anak (pulang 09.30 & 10.00)",
-     "n": "Paling lambat berangkat 09.10.",
+     "t": "Jemput Nuha, Fatimah & Faruq (pulang 09.30 & 10.00)",
+     "n": "Paling lambat berangkat 09.10. Satu perjalanan: Faruq menunggu di sekolah sambil bermain sampai Nuha dan Fatimah pulang 09.30, lalu pulang bersama.",
      "d": [
-      "Berangkat 09.00–09.10, jemput anak 09.30 dan 10.00."
+      "Berangkat 09.00–09.10, jemput Nuha dan Fatimah 09.30 (Faruq menunggu sambil bermain, pulang 10.00)."
      ],
      "p": [
+      "Sekolah mereka berdekatan, jadi satu perjalanan.",
       "Selagi menunggu: balas pesan atau dengarkan audio Inggris."
      ]
     },
@@ -5138,10 +5116,58 @@
    },
    {
     "s": "07:30",
-    "e": "10:00",
+    "e": "08:30",
     "c": "deep",
     "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email.",
+    "n": "Blok utama: satu target besar. Pekan ini dipersingkat karena jemput Faruq 09.00.",
+    "d": [
+     "Kerjakan satu target utama yang ditulis tadi malam.",
+     "Satu tugas saja: desain, coding, atau revisi besar.",
+     "Berhenti tepat waktu dan tulis catatan 'lanjut dari sini'."
+    ],
+    "p": [
+     "HP senyap dan di luar jangkauan tangan. Tutup tab WhatsApp dan email.",
+     "Timer 50 menit kerja, 5–10 menit jeda (minum, peregangan).",
+     "Mulai dari bagian tersulit selagi otak segar."
+    ]
+   },
+   {
+    "s": "08:30",
+    "e": "08:45",
+    "c": "keluarga",
+    "t": "Bersiap berangkat",
+    "n": "Toilet, cuci muka atau wudhu, ganti baju, siapkan helm, jaket, dan kunci motor.",
+    "d": [
+     "Toilet, cuci muka atau wudhu, ganti baju.",
+     "Siapkan helm, jaket, kunci motor.",
+     "Bawaan: HP, dompet, kunci, air minum."
+    ],
+    "p": [
+     "Isi daya HP sebelum berangkat."
+    ]
+   },
+   {
+    "s": "08:45",
+    "e": "09:15",
+    "c": "keluarga",
+    "t": "Jemput Faruq (motor, jika giliran, pulang 09.00)",
+    "n": "Berangkat 08.45 dengan motor, jemput 09.00, tiba di rumah 09.15. Kalau bukan giliran Anda, lanjutkan deep work.",
+    "d": [
+     "Cek giliran jemput dari malam sebelumnya.",
+     "Berangkat 08.45 dengan motor, jemput Faruq jam 09.00.",
+     "Tiba di rumah sekitar 09.15."
+    ],
+    "p": [
+     "Pakai helm dan jaket, berkendara pelan.",
+     "Kalau bukan giliran, lanjutkan deep work tanpa jeda."
+    ]
+   },
+   {
+    "s": "09:15",
+    "e": "10:00",
+    "c": "deep",
+    "t": "Deep work lanjutan",
+    "n": "Lanjutkan target utama sampai 10.00.",
     "d": [
      "Kerjakan satu target utama yang ditulis tadi malam.",
      "Satu tugas saja: desain, coding, atau revisi besar.",
@@ -5187,60 +5213,39 @@
    },
    {
     "s": "10:25",
-    "e": "11:15",
+    "e": "11:30",
     "c": "keluarga",
-    "t": "Berangkat, jemput anak pertama",
-    "n": "Paling lambat berangkat 10.30.",
+    "t": "Berangkat, jemput Nuha & Fatimah",
+    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah pulang sekolah 11.00, tiba di rumah sekitar 11.30.",
     "d": [
-     "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-     "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+     "Berangkat paling lambat 10.30, jemput Nuha dan Fatimah jam 11.00.",
+     "Di jalan: dengarkan podcast Speaking Confidence atau tilawah murottal."
     ],
     "p": [
-     "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-     "Bergantian dengan kajian kalau sedang ingin."
+     "Dengarkan cerita sekolah mereka di mobil. Ini waktu berharga.",
+     "Tiba di rumah sekitar 11.30."
     ]
    },
    {
-    "s": "11:15",
+    "s": "11:30",
+    "e": "11:45",
+    "c": "ibadah",
+    "t": "Sholat Zuhur & istirahat",
+    "n": "Zuhur, minum, tilawah singkat.",
+    "d": [
+     "Sholat Zuhur, minum air putih.",
+     "Tilawah singkat atau rebahan sebentar."
+    ],
+    "p": [
+     "Jaga ritme: makan siang tidak lewat jam 13.00."
+    ]
+   },
+   {
+    "s": "11:45",
     "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
-    "d": [
-     "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-     "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-     "Tilawah pribadi 15–20 menit.",
-     "Balas pesan klien dan kirim kabar progres pagi tadi.",
-     "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-     "Kumpulkan referensi desain untuk tugas besok.",
-     "Admin: invoice dan jadwal meeting.",
-     "Catat ide konten atau perbaikan produk."
-    ],
-    "p": [
-     "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-     "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
-     "Bawa charger dan headset."
-    ]
-   },
-   {
-    "s": "12:15",
-    "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput anak ketiga & pulang",
-    "n": "",
-    "d": [
-     "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
-    ],
-    "p": [
-     "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
-    ]
-   },
-   {
-    "s": "12:45",
-    "e": "13:15",
     "c": "energi",
     "t": "Makan siang",
-    "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya.",
+    "n": "Porsi sedang. Faruq pulang 09.00 pekan ini (ujian akhir semester), jadi tidak perlu dijemput siang.",
     "d": [
      "Isi piring: separuh sayur dan buah, seperempat nasi, seperempat lauk.",
      "Lauk: ayam, ikan, telur, tempe, tahu."
@@ -5252,8 +5257,8 @@
     ]
    },
    {
-    "s": "13:15",
-    "e": "13:45",
+    "s": "12:15",
+    "e": "12:45",
     "c": "energi",
     "t": "Qailulah 30 menit",
     "n": "Pasang alarm. Tubuh memulihkan diri di hari latihan.",
@@ -5266,7 +5271,7 @@
     ]
    },
    {
-    "s": "13:45",
+    "s": "12:45",
     "e": "15:00",
     "c": "kerja",
     "t": "Kerja sesi 2",
@@ -5348,9 +5353,17 @@
    {
     "s": "19:30",
     "e": "20:15",
-    "c": "keluarga",
-    "t": "Waktu bersama keluarga",
-    "n": "Tidak ada Tilawati malam selama libur kelas."
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Libur Tilawati: malam dipakai remake aplikasi Tasmi' sampai batch 7 dimulai 5 Desember. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
    },
    {
     "s": "20:15",
@@ -5391,11 +5404,40 @@
     ]
    },
    {
-    "s": "21:30",
+    "s": "21:15",
+    "e": "22:15",
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Sesi malam kedua. Berhenti tepat 22.15. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
+   },
+   {
+    "s": "22:15",
+    "e": "22:30",
+    "c": "ringan",
+    "t": "Tutup laptop & bersiap tidur",
+    "n": "Tidur paling lambat 22.30.",
+    "d": [
+     "Simpan pekerjaan, tutup laptop, matikan layar.",
+     "Wudhu, sikat gigi, bersiap tidur."
+    ],
+    "p": [
+     "Tidur paling lambat 22.30."
+    ]
+   },
+   {
+    "s": "22:30",
     "e": "04:00",
     "c": "energi",
     "t": "Tidur",
-    "n": "Tidur lebih awal selama kelas libur, membayar utang tidur.",
+    "n": "Tidur paling lambat 22.30. Besok bangun 04.00.",
     "d": [
      "Wudhu, doa tidur, HP jauh dari tempat tidur."
     ],
@@ -5477,10 +5519,58 @@
    },
    {
     "s": "07:30",
-    "e": "10:00",
+    "e": "08:30",
     "c": "deep",
     "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email.",
+    "n": "Blok utama: satu target besar. Pekan ini dipersingkat karena jemput Faruq 09.00.",
+    "d": [
+     "Kerjakan satu target utama yang ditulis tadi malam.",
+     "Satu tugas saja: desain, coding, atau revisi besar.",
+     "Berhenti tepat waktu dan tulis catatan 'lanjut dari sini'."
+    ],
+    "p": [
+     "HP senyap dan di luar jangkauan tangan. Tutup tab WhatsApp dan email.",
+     "Timer 50 menit kerja, 5–10 menit jeda (minum, peregangan).",
+     "Mulai dari bagian tersulit selagi otak segar."
+    ]
+   },
+   {
+    "s": "08:30",
+    "e": "08:45",
+    "c": "keluarga",
+    "t": "Bersiap berangkat",
+    "n": "Toilet, cuci muka atau wudhu, ganti baju, siapkan helm, jaket, dan kunci motor.",
+    "d": [
+     "Toilet, cuci muka atau wudhu, ganti baju.",
+     "Siapkan helm, jaket, kunci motor.",
+     "Bawaan: HP, dompet, kunci, air minum."
+    ],
+    "p": [
+     "Isi daya HP sebelum berangkat."
+    ]
+   },
+   {
+    "s": "08:45",
+    "e": "09:15",
+    "c": "keluarga",
+    "t": "Jemput Faruq (motor, jika giliran, pulang 09.00)",
+    "n": "Berangkat 08.45 dengan motor, jemput 09.00, tiba di rumah 09.15. Kalau bukan giliran Anda, lanjutkan deep work.",
+    "d": [
+     "Cek giliran jemput dari malam sebelumnya.",
+     "Berangkat 08.45 dengan motor, jemput Faruq jam 09.00.",
+     "Tiba di rumah sekitar 09.15."
+    ],
+    "p": [
+     "Pakai helm dan jaket, berkendara pelan.",
+     "Kalau bukan giliran, lanjutkan deep work tanpa jeda."
+    ]
+   },
+   {
+    "s": "09:15",
+    "e": "10:00",
+    "c": "deep",
+    "t": "Deep work lanjutan",
+    "n": "Lanjutkan target utama sampai 10.00.",
     "d": [
      "Kerjakan satu target utama yang ditulis tadi malam.",
      "Satu tugas saja: desain, coding, atau revisi besar.",
@@ -5505,7 +5595,7 @@
      "Minum air dan ke toilet."
     ],
     "p": [
-     "Hari ini tidak ada latihan beban. Tubuh sedang beradaptasi."
+     "Ini bukan latihan, hanya melemaskan badan setelah duduk lama."
     ]
    },
    {
@@ -5513,7 +5603,7 @@
     "e": "10:25",
     "c": "keluarga",
     "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an.",
+    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil. Bawa laptop, charger, dan perlengkapan adik.",
     "d": [
      "Toilet, cuci muka atau wudhu, ganti baju.",
      "Panaskan mobil.",
@@ -5526,57 +5616,50 @@
    },
    {
     "s": "10:25",
-    "e": "11:15",
+    "e": "11:00",
     "c": "keluarga",
-    "t": "Berangkat, jemput anak pertama",
-    "n": "Paling lambat berangkat 10.30.",
+    "t": "Berangkat, antar adik therapy",
+    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek.",
     "d": [
-     "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-     "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+     "Berangkat paling lambat 10.30 mengantar adik therapy jam 11.00.",
+     "Bawa laptop, charger, dan perlengkapan adik."
     ],
     "p": [
-     "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-     "Bergantian dengan kajian kalau sedang ingin."
+     "Nuha dan Fatimah dijemput kakek. Pastikan kakek sudah dikabari."
     ]
    },
    {
-    "s": "11:15",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
+    "s": "11:00",
+    "e": "12:00",
+    "c": "deep",
+    "t": "Menunggu adik therapy: deep work atau kerja ringan",
+    "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
     "d": [
-     "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-     "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-     "Tilawah pribadi 15–20 menit.",
-     "Balas pesan klien dan kirim kabar progres pagi tadi.",
-     "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-     "Kumpulkan referensi desain untuk tugas besok.",
-     "Admin: invoice dan jadwal meeting.",
-     "Catat ide konten atau perbaikan produk."
+     "Pilih satu target: deep work kalau tempat tenang, kerja ringan kalau ramai.",
+     "Kerja ringan: balas pesan klien, admin, lamaran kerja, merapikan file."
     ],
     "p": [
-     "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-     "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
-     "Bawa charger dan headset."
+     "Pakai headset dan HP senyap.",
+     "Selesai 12.00, jangan mulai tugas baru yang tidak bisa dihentikan."
     ]
    },
    {
-    "s": "12:15",
-    "e": "12:45",
+    "s": "12:00",
+    "e": "12:30",
     "c": "keluarga",
-    "t": "Jemput anak ketiga & pulang",
-    "n": "",
+    "t": "Pulang dari therapy",
+    "n": "Tiba di rumah sekitar 12.30. Faruq pulang 09.00 pekan ini (ujian akhir semester), jadi tidak perlu dijemput siang.",
     "d": [
-     "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
+     "Antar adik pulang, jemput Faruq 12.15 kalau giliran Anda.",
+     "Tiba di rumah sekitar 12.30 (12.45 kalau jemput Faruq)."
     ],
     "p": [
-     "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
+     "Minum air dan ke toilet sebelum menyetir."
     ]
    },
    {
-    "s": "12:45",
-    "e": "13:15",
+    "s": "12:30",
+    "e": "13:00",
     "c": "energi",
     "t": "Makan siang",
     "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya.",
@@ -5591,8 +5674,8 @@
     ]
    },
    {
-    "s": "13:15",
-    "e": "13:35",
+    "s": "13:00",
+    "e": "13:20",
     "c": "energi",
     "t": "Qailulah 20 menit",
     "n": "Pasang alarm. Jangan lebih dari 30 menit.",
@@ -5606,7 +5689,7 @@
     ]
    },
    {
-    "s": "13:40",
+    "s": "13:25",
     "e": "15:00",
     "c": "kerja",
     "t": "Kerja sesi 2",
@@ -5669,9 +5752,17 @@
    {
     "s": "19:30",
     "e": "20:15",
-    "c": "keluarga",
-    "t": "Waktu bersama keluarga",
-    "n": "Tidak ada Tilawati malam selama libur kelas."
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Libur Tilawati: malam dipakai remake aplikasi Tasmi' sampai batch 7 dimulai 5 Desember. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
    },
    {
     "s": "20:15",
@@ -5712,11 +5803,40 @@
     ]
    },
    {
-    "s": "21:30",
+    "s": "21:15",
+    "e": "22:15",
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Sesi malam kedua. Berhenti tepat 22.15. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
+   },
+   {
+    "s": "22:15",
+    "e": "22:30",
+    "c": "ringan",
+    "t": "Tutup laptop & bersiap tidur",
+    "n": "Tidur paling lambat 22.30.",
+    "d": [
+     "Simpan pekerjaan, tutup laptop, matikan layar.",
+     "Wudhu, sikat gigi, bersiap tidur."
+    ],
+    "p": [
+     "Tidur paling lambat 22.30."
+    ]
+   },
+   {
+    "s": "22:30",
     "e": "04:00",
     "c": "energi",
     "t": "Tidur",
-    "n": "Tidur lebih awal selama kelas libur, membayar utang tidur.",
+    "n": "Tidur paling lambat 22.30. Besok bangun 04.00.",
     "d": [
      "Wudhu, doa tidur, HP jauh dari tempat tidur."
     ],
@@ -5790,10 +5910,58 @@
    },
    {
     "s": "07:30",
-    "e": "10:00",
+    "e": "08:30",
     "c": "deep",
     "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email.",
+    "n": "Blok utama: satu target besar. Pekan ini dipersingkat karena jemput Faruq 09.00.",
+    "d": [
+     "Kerjakan satu target utama yang ditulis tadi malam.",
+     "Satu tugas saja: desain, coding, atau revisi besar.",
+     "Berhenti tepat waktu dan tulis catatan 'lanjut dari sini'."
+    ],
+    "p": [
+     "HP senyap dan di luar jangkauan tangan. Tutup tab WhatsApp dan email.",
+     "Timer 50 menit kerja, 5–10 menit jeda (minum, peregangan).",
+     "Mulai dari bagian tersulit selagi otak segar."
+    ]
+   },
+   {
+    "s": "08:30",
+    "e": "08:45",
+    "c": "keluarga",
+    "t": "Bersiap berangkat",
+    "n": "Toilet, cuci muka atau wudhu, ganti baju, siapkan helm, jaket, dan kunci motor.",
+    "d": [
+     "Toilet, cuci muka atau wudhu, ganti baju.",
+     "Siapkan helm, jaket, kunci motor.",
+     "Bawaan: HP, dompet, kunci, air minum."
+    ],
+    "p": [
+     "Isi daya HP sebelum berangkat."
+    ]
+   },
+   {
+    "s": "08:45",
+    "e": "09:15",
+    "c": "keluarga",
+    "t": "Jemput Faruq (motor, jika giliran, pulang 09.00)",
+    "n": "Berangkat 08.45 dengan motor, jemput 09.00, tiba di rumah 09.15. Kalau bukan giliran Anda, lanjutkan deep work.",
+    "d": [
+     "Cek giliran jemput dari malam sebelumnya.",
+     "Berangkat 08.45 dengan motor, jemput Faruq jam 09.00.",
+     "Tiba di rumah sekitar 09.15."
+    ],
+    "p": [
+     "Pakai helm dan jaket, berkendara pelan.",
+     "Kalau bukan giliran, lanjutkan deep work tanpa jeda."
+    ]
+   },
+   {
+    "s": "09:15",
+    "e": "10:00",
+    "c": "deep",
+    "t": "Deep work lanjutan",
+    "n": "Lanjutkan target utama sampai 10.00.",
     "d": [
      "Kerjakan satu target utama yang ditulis tadi malam.",
      "Satu tugas saja: desain, coding, atau revisi besar.",
@@ -5818,7 +5986,7 @@
      "Minum air dan ke toilet."
     ],
     "p": [
-     "Hari ini tidak ada latihan beban. Tubuh sedang beradaptasi."
+     "Ini bukan latihan, hanya melemaskan badan setelah duduk lama."
     ]
    },
    {
@@ -5839,60 +6007,39 @@
    },
    {
     "s": "10:25",
-    "e": "11:15",
+    "e": "11:30",
     "c": "keluarga",
-    "t": "Berangkat, jemput anak pertama",
-    "n": "Paling lambat berangkat 10.30.",
+    "t": "Berangkat, jemput Nuha & Fatimah",
+    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah pulang sekolah 11.00, tiba di rumah sekitar 11.30.",
     "d": [
-     "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-     "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+     "Berangkat paling lambat 10.30, jemput Nuha dan Fatimah jam 11.00.",
+     "Di jalan: dengarkan podcast Speaking Confidence atau tilawah murottal."
     ],
     "p": [
-     "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-     "Bergantian dengan kajian kalau sedang ingin."
+     "Dengarkan cerita sekolah mereka di mobil. Ini waktu berharga.",
+     "Tiba di rumah sekitar 11.30."
     ]
    },
    {
-    "s": "11:15",
+    "s": "11:30",
+    "e": "11:45",
+    "c": "ibadah",
+    "t": "Sholat Zuhur & istirahat",
+    "n": "Zuhur, minum, tilawah singkat.",
+    "d": [
+     "Sholat Zuhur, minum air putih.",
+     "Tilawah singkat atau rebahan sebentar."
+    ],
+    "p": [
+     "Jaga ritme: makan siang tidak lewat jam 13.00."
+    ]
+   },
+   {
+    "s": "11:45",
     "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
-    "d": [
-     "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-     "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-     "Tilawah pribadi 15–20 menit.",
-     "Balas pesan klien dan kirim kabar progres pagi tadi.",
-     "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-     "Kumpulkan referensi desain untuk tugas besok.",
-     "Admin: invoice dan jadwal meeting.",
-     "Catat ide konten atau perbaikan produk."
-    ],
-    "p": [
-     "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-     "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
-     "Bawa charger dan headset."
-    ]
-   },
-   {
-    "s": "12:15",
-    "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput anak ketiga & pulang",
-    "n": "",
-    "d": [
-     "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
-    ],
-    "p": [
-     "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
-    ]
-   },
-   {
-    "s": "12:45",
-    "e": "13:15",
     "c": "energi",
     "t": "Makan siang",
-    "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya.",
+    "n": "Porsi sedang. Faruq pulang 09.00 pekan ini (ujian akhir semester), jadi tidak perlu dijemput siang.",
     "d": [
      "Isi piring: separuh sayur dan buah, seperempat nasi, seperempat lauk.",
      "Lauk: ayam, ikan, telur, tempe, tahu."
@@ -5904,8 +6051,8 @@
     ]
    },
    {
-    "s": "13:15",
-    "e": "13:35",
+    "s": "12:15",
+    "e": "12:35",
     "c": "energi",
     "t": "Qailulah 20 menit",
     "n": "Pasang alarm. Jangan lebih dari 30 menit.",
@@ -5919,7 +6066,7 @@
     ]
    },
    {
-    "s": "13:40",
+    "s": "12:40",
     "e": "14:45",
     "c": "kerja",
     "t": "Kerja sesi 2 (lebih pendek)",
@@ -6021,9 +6168,17 @@
    {
     "s": "19:30",
     "e": "20:15",
-    "c": "keluarga",
-    "t": "Waktu bersama keluarga",
-    "n": "Tidak ada Tilawati malam selama libur kelas."
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Libur Tilawati: malam dipakai remake aplikasi Tasmi' sampai batch 7 dimulai 5 Desember. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
    },
    {
     "s": "20:15",
@@ -6064,11 +6219,40 @@
     ]
    },
    {
-    "s": "21:30",
+    "s": "21:15",
+    "e": "22:15",
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Sesi malam kedua. Berhenti tepat 22.15. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
+   },
+   {
+    "s": "22:15",
+    "e": "22:30",
+    "c": "ringan",
+    "t": "Tutup laptop & bersiap tidur",
+    "n": "Tidur paling lambat 22.30.",
+    "d": [
+     "Simpan pekerjaan, tutup laptop, matikan layar.",
+     "Wudhu, sikat gigi, bersiap tidur."
+    ],
+    "p": [
+     "Tidur paling lambat 22.30."
+    ]
+   },
+   {
+    "s": "22:30",
     "e": "04:00",
     "c": "energi",
     "t": "Tidur",
-    "n": "Tidur lebih awal selama kelas libur, membayar utang tidur.",
+    "n": "Tidur paling lambat 22.30. Besok bangun 04.00.",
     "d": [
      "Wudhu, doa tidur, HP jauh dari tempat tidur."
     ],
@@ -6142,10 +6326,58 @@
    },
    {
     "s": "07:30",
-    "e": "10:00",
+    "e": "08:30",
     "c": "deep",
     "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email.",
+    "n": "Blok utama: satu target besar. Pekan ini dipersingkat karena jemput Faruq 09.00.",
+    "d": [
+     "Kerjakan satu target utama yang ditulis tadi malam.",
+     "Satu tugas saja: desain, coding, atau revisi besar.",
+     "Berhenti tepat waktu dan tulis catatan 'lanjut dari sini'."
+    ],
+    "p": [
+     "HP senyap dan di luar jangkauan tangan. Tutup tab WhatsApp dan email.",
+     "Timer 50 menit kerja, 5–10 menit jeda (minum, peregangan).",
+     "Mulai dari bagian tersulit selagi otak segar."
+    ]
+   },
+   {
+    "s": "08:30",
+    "e": "08:45",
+    "c": "keluarga",
+    "t": "Bersiap berangkat",
+    "n": "Toilet, cuci muka atau wudhu, ganti baju, siapkan helm, jaket, dan kunci motor.",
+    "d": [
+     "Toilet, cuci muka atau wudhu, ganti baju.",
+     "Siapkan helm, jaket, kunci motor.",
+     "Bawaan: HP, dompet, kunci, air minum."
+    ],
+    "p": [
+     "Isi daya HP sebelum berangkat."
+    ]
+   },
+   {
+    "s": "08:45",
+    "e": "09:15",
+    "c": "keluarga",
+    "t": "Jemput Faruq (motor, jika giliran, pulang 09.00)",
+    "n": "Berangkat 08.45 dengan motor, jemput 09.00, tiba di rumah 09.15. Kalau bukan giliran Anda, lanjutkan deep work.",
+    "d": [
+     "Cek giliran jemput dari malam sebelumnya.",
+     "Berangkat 08.45 dengan motor, jemput Faruq jam 09.00.",
+     "Tiba di rumah sekitar 09.15."
+    ],
+    "p": [
+     "Pakai helm dan jaket, berkendara pelan.",
+     "Kalau bukan giliran, lanjutkan deep work tanpa jeda."
+    ]
+   },
+   {
+    "s": "09:15",
+    "e": "10:00",
+    "c": "deep",
+    "t": "Deep work lanjutan",
+    "n": "Lanjutkan target utama sampai 10.00.",
     "d": [
      "Kerjakan satu target utama yang ditulis tadi malam.",
      "Satu tugas saja: desain, coding, atau revisi besar.",
@@ -6178,7 +6410,7 @@
     "e": "10:25",
     "c": "keluarga",
     "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an.",
+    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil. Bawa laptop, charger, dan perlengkapan adik.",
     "d": [
      "Toilet, cuci muka atau wudhu, ganti baju.",
      "Panaskan mobil.",
@@ -6191,57 +6423,50 @@
    },
    {
     "s": "10:25",
-    "e": "11:15",
+    "e": "11:00",
     "c": "keluarga",
-    "t": "Berangkat, jemput anak pertama",
-    "n": "Paling lambat berangkat 10.30.",
+    "t": "Berangkat, antar adik therapy",
+    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek.",
     "d": [
-     "Berangkat paling lambat 10.30, jemput anak pertama jam 11.00.",
-     "Di jalan: dengarkan podcast Speak Confident English atau Business English Pod (cukup audionya)."
+     "Berangkat paling lambat 10.30 mengantar adik therapy jam 11.00.",
+     "Bawa laptop, charger, dan perlengkapan adik."
     ],
     "p": [
-     "Ulangi pelan frasa yang tertangkap telinga; nanti simpan ke Frasa saat menunggu.",
-     "Bergantian dengan kajian kalau sedang ingin."
+     "Nuha dan Fatimah dijemput kakek. Pastikan kakek sudah dikabari."
     ]
    },
    {
-    "s": "11:15",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput anak kedua 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
+    "s": "11:00",
+    "e": "12:00",
+    "c": "deep",
+    "t": "Menunggu adik therapy: deep work atau kerja ringan",
+    "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
     "d": [
-     "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-     "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-     "Tilawah pribadi 15–20 menit.",
-     "Balas pesan klien dan kirim kabar progres pagi tadi.",
-     "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-     "Kumpulkan referensi desain untuk tugas besok.",
-     "Admin: invoice dan jadwal meeting.",
-     "Catat ide konten atau perbaikan produk."
+     "Pilih satu target: deep work kalau tempat tenang, kerja ringan kalau ramai.",
+     "Kerja ringan: balas pesan klien, admin, lamaran kerja, merapikan file."
     ],
     "p": [
-     "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-     "Anak kedua pulang 11.30. Pasang alarm supaya tidak telat.",
-     "Bawa charger dan headset."
+     "Pakai headset dan HP senyap.",
+     "Selesai 12.00, jangan mulai tugas baru yang tidak bisa dihentikan."
     ]
    },
    {
-    "s": "12:15",
-    "e": "12:45",
+    "s": "12:00",
+    "e": "12:30",
     "c": "keluarga",
-    "t": "Jemput anak ketiga & pulang",
-    "n": "",
+    "t": "Pulang dari therapy",
+    "n": "Tiba di rumah sekitar 12.30. Faruq pulang 09.00 pekan ini (ujian akhir semester), jadi tidak perlu dijemput siang.",
     "d": [
-     "Jemput anak ketiga jam 12.15, lalu pulang bersama semua anak."
+     "Antar adik pulang, jemput Faruq 12.15 kalau giliran Anda.",
+     "Tiba di rumah sekitar 12.30 (12.45 kalau jemput Faruq)."
     ],
     "p": [
-     "Dengarkan cerita sekolah mereka di mobil. Ini waktu dekat yang bagus."
+     "Minum air dan ke toilet sebelum menyetir."
     ]
    },
    {
-    "s": "12:45",
-    "e": "13:15",
+    "s": "12:30",
+    "e": "13:00",
     "c": "energi",
     "t": "Makan siang",
     "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya.",
@@ -6256,8 +6481,8 @@
     ]
    },
    {
-    "s": "13:15",
-    "e": "13:45",
+    "s": "13:00",
+    "e": "13:30",
     "c": "energi",
     "t": "Qailulah 30 menit",
     "n": "Pasang alarm. Tubuh memulihkan diri di hari latihan.",
@@ -6270,7 +6495,7 @@
     ]
    },
    {
-    "s": "13:45",
+    "s": "13:30",
     "e": "15:00",
     "c": "kerja",
     "t": "Kerja sesi 2",
@@ -6336,7 +6561,7 @@
    },
    {
     "s": "17:30",
-    "e": "19:15",
+    "e": "19:00",
     "c": "ibadah",
     "t": "Maghrib, makan malam, Isya berjamaah",
     "n": "Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
@@ -6350,11 +6575,19 @@
     ]
    },
    {
-    "s": "19:30",
+    "s": "19:00",
     "e": "20:15",
-    "c": "keluarga",
-    "t": "Waktu bersama keluarga",
-    "n": "Tidak ada Tilawati malam selama libur kelas."
+    "c": "ibadah",
+    "t": "Mengisi kelas fiqih",
+    "n": "Rutin setiap Kamis malam, 19.00–20.15.",
+    "d": [
+     "Mengisi kelas fiqih pukul 19.00 sampai 20.15.",
+     "Siapkan materi dan catatan sebelum mulai."
+    ],
+    "p": [
+     "Sholat Isya dulu sebelum kelas dimulai.",
+     "Siapkan materi sore harinya supaya malam tidak terburu-buru."
+    ]
    },
    {
     "s": "20:15",
@@ -6395,11 +6628,40 @@
     ]
    },
    {
-    "s": "21:30",
+    "s": "21:15",
+    "e": "22:15",
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Sesi malam kedua. Berhenti tepat 22.15. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
+   },
+   {
+    "s": "22:15",
+    "e": "22:30",
+    "c": "ringan",
+    "t": "Tutup laptop & bersiap tidur",
+    "n": "Tidur paling lambat 22.30.",
+    "d": [
+     "Simpan pekerjaan, tutup laptop, matikan layar.",
+     "Wudhu, sikat gigi, bersiap tidur."
+    ],
+    "p": [
+     "Tidur paling lambat 22.30."
+    ]
+   },
+   {
+    "s": "22:30",
     "e": "04:00",
     "c": "energi",
     "t": "Tidur",
-    "n": "Tidur lebih awal selama kelas libur, membayar utang tidur.",
+    "n": "Tidur paling lambat 22.30. Besok bangun 04.00.",
     "d": [
      "Wudhu, doa tidur, HP jauh dari tempat tidur."
     ],
@@ -6514,15 +6776,32 @@
    },
    {
     "s": "09:00",
-    "e": "10:30",
+    "e": "10:00",
     "c": "keluarga",
-    "t": "Jemput anak (pulang 09.30 & 10.00)",
-    "n": "Paling lambat berangkat 09.10.",
+    "t": "Jemput Nuha, Fatimah & Faruq (pulang 09.00 & 09.30)",
+    "n": "Satu perjalanan dengan mobil. Berangkat paling lambat 09.10. Faruq (pulang 09.00) menunggu di sekolah sambil bermain sampai Nuha dan Fatimah pulang 09.30, tiba di rumah sekitar 10.00.",
     "d": [
-     "Berangkat 09.00–09.10, jemput anak 09.30 dan 10.00."
+     "Berangkat 09.00–09.10 dengan mobil.",
+     "Jemput Nuha dan Fatimah 09.30, Faruq sudah menunggu di sekolah.",
+     "Tiba di rumah sekitar 10.00."
     ],
     "p": [
+     "Sekolah mereka berdekatan, jadi satu perjalanan.",
      "Selagi menunggu: balas pesan atau dengarkan audio Inggris."
+    ]
+   },
+   {
+    "s": "10:00",
+    "e": "10:30",
+    "c": "deep",
+    "t": "Deep work lanjutan",
+    "n": "Sisa waktu sebelum bersiap sholat Jumat.",
+    "d": [
+     "Lanjutkan target utama pekan ini.",
+     "Berangkat jemput anak lain kalau perlu."
+    ],
+    "p": [
+     "Sesuaikan jam jemput dengan jadwal sekolah."
     ]
    },
    {
@@ -6687,9 +6966,17 @@
    {
     "s": "19:30",
     "e": "20:30",
-    "c": "keluarga",
-    "t": "Waktu bersama keluarga",
-    "n": "Tidak ada Tilawati malam selama libur kelas."
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Libur Tilawati: malam dipakai remake aplikasi Tasmi' sampai batch 7 dimulai 5 Desember. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
    },
    {
     "s": "20:30",
@@ -6729,10 +7016,39 @@
    },
    {
     "s": "21:30",
+    "e": "22:15",
+    "c": "deep",
+    "t": "Remake Tasmi' app",
+    "n": "Sesi malam kedua. Berhenti tepat 22.15. Kalau target utama hari ini belum selesai karena pagi terpotong, kerjakan dulu di sesi ini dan Tasmi' ambil sisa waktunya.",
+    "d": [
+     "Kerjakan satu bagian kecil remake aplikasi Tasmi': satu layar, satu fitur, atau satu perbaikan.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
+    ],
+    "p": [
+     "Berhenti tepat waktu supaya tidur tidak lewat 22.30.",
+     "Pilih target kecil yang selesai dalam satu sesi."
+    ]
+   },
+   {
+    "s": "22:15",
+    "e": "22:30",
+    "c": "ringan",
+    "t": "Tutup laptop & bersiap tidur",
+    "n": "Tidur paling lambat 22.30.",
+    "d": [
+     "Simpan pekerjaan, tutup laptop, matikan layar.",
+     "Wudhu, sikat gigi, bersiap tidur."
+    ],
+    "p": [
+     "Tidur paling lambat 22.30."
+    ]
+   },
+   {
+    "s": "22:30",
     "e": "04:00",
     "c": "energi",
     "t": "Tidur",
-    "n": "Tidur lebih awal selama kelas libur, membayar utang tidur.",
+    "n": "Tidur paling lambat 22.30. Besok bangun 04.00.",
     "d": [
      "Wudhu, doa tidur, HP jauh dari tempat tidur."
     ],
