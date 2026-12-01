@@ -5868,14 +5868,16 @@
     "s": "05:00",
     "e": "06:00",
     "c": "deep",
-    "t": "Deep work tambahan (Tilawati libur)",
-    "n": "Kelas libur sampai batch baru. Satu jam ini untuk target utama: portofolio, lamaran kerja, atau proyek klien.",
+    "t": "Deep work: lihat hasil Claude Code (app client)",
+    "n": "Aplikasi klien sudah di tahap testing. Mulai dengan membuka hasil kerja Claude Code, lalu lanjut ke nomor 2 di Phase 1.",
     "d": [
-     "Tulis satu target di awal blok, lalu kerjakan sampai selesai.",
-     "Prioritas pekan ini: lamaran kerja dan portofolio, lalu proyek klien."
+     "Buka hasil Claude Code: baca ringkasan perubahan dan hasil testing.",
+     "Catat yang lolos dan yang masih gagal.",
+     "Mulai nomor 2 di Phase 1."
     ],
     "p": [
-     "HP senyap, tanpa WhatsApp dan email."
+     "HP senyap, tanpa WhatsApp dan email.",
+     "Tulis satu kalimat target di awal blok."
     ]
    },
    {
@@ -5912,17 +5914,16 @@
     "s": "07:30",
     "e": "08:30",
     "c": "deep",
-    "t": "Deep work",
-    "n": "Blok utama: satu target besar. Pekan ini dipersingkat karena jemput Faruq 09.00.",
+    "t": "Deep work: app client, lanjut Phase 1",
+    "n": "Lanjutkan Phase 1 sampai selesai. Pekan ini dipersingkat karena jemput Faruq 09.00.",
     "d": [
-     "Kerjakan satu target utama yang ditulis tadi malam.",
-     "Satu tugas saja: desain, coding, atau revisi besar.",
-     "Berhenti tepat waktu dan tulis catatan 'lanjut dari sini'."
+     "Selesaikan nomor 2 di Phase 1.",
+     "Jalankan testing untuk bagian yang baru selesai.",
+     "Tulis catatan 'lanjut dari sini' sebelum berhenti."
     ],
     "p": [
      "HP senyap dan di luar jangkauan tangan. Tutup tab WhatsApp dan email.",
-     "Timer 50 menit kerja, 5–10 menit jeda (minum, peregangan).",
-     "Mulai dari bagian tersulit selagi otak segar."
+     "Timer 50 menit kerja, 5–10 menit jeda (minum, peregangan)."
     ]
    },
    {
@@ -5960,16 +5961,14 @@
     "s": "09:15",
     "e": "10:00",
     "c": "deep",
-    "t": "Deep work lanjutan",
-    "n": "Lanjutkan target utama sampai 10.00.",
+    "t": "Deep work lanjutan: app client",
+    "n": "Lanjutkan Phase 1 sampai tuntas, atau mulai Phase 2 kalau sudah selesai.",
     "d": [
-     "Kerjakan satu target utama yang ditulis tadi malam.",
-     "Satu tugas saja: desain, coding, atau revisi besar.",
-     "Berhenti tepat waktu dan tulis catatan 'lanjut dari sini'."
+     "Lanjutkan dari catatan 'lanjut dari sini'.",
+     "Kalau Phase 1 selesai, mulai Phase 2."
     ],
     "p": [
-     "HP senyap dan di luar jangkauan tangan. Tutup tab WhatsApp dan email.",
-     "Timer 50 menit kerja, 5–10 menit jeda (minum, peregangan).",
+     "HP senyap dan di luar jangkauan tangan.",
      "Mulai dari bagian tersulit selagi otak segar."
     ]
    },
@@ -6069,11 +6068,12 @@
     "s": "12:40",
     "e": "14:45",
     "c": "kerja",
-    "t": "Kerja sesi 2 (lebih pendek)",
-    "n": "Revisi atau lanjutan pekerjaan pagi.",
+    "t": "Kerja sesi 2: app client, Phase 2",
+    "n": "Selesaikan Phase 2, lalu lanjut ke phase berikutnya sesuai urutan.",
     "d": [
-     "Revisi, lanjutan pekerjaan pagi, riset, merapikan file.",
-     "Kerjakan hal yang butuh fokus sedang."
+     "Kerjakan Phase 2 sampai selesai.",
+     "Testing setelah tiap bagian selesai.",
+     "Kalau Phase 2 tuntas, lanjut ke Phase 3."
     ],
     "p": [
      "Cuci muka dulu sebelum mulai.",
@@ -6123,17 +6123,30 @@
    },
    {
     "s": "15:45",
-    "e": "17:00",
-    "c": "kerja",
-    "t": "Kerja sesi 3 di rumah orang tua",
-    "n": "Bawa laptop: 75 menit untuk revisi, riset, atau tilawah. Bisa juga jalan kaki 20 menit.",
+    "e": "16:15",
+    "c": "ringan",
+    "t": "Telepon Andi",
+    "n": "Ngobrol dengan teman dekat. Sesi ini bebas dari pekerjaan.",
     "d": [
-     "Revisi kecil dari feedback klien.",
-     "Riset dan merapikan alur untuk tugas besok.",
-     "Menulis studi kasus portofolio sedikit demi sedikit."
+     "Telepon Andi, tanyakan kabarnya.",
+     "Ngobrol santai, tanpa membuka laptop."
     ],
     "p": [
-     "75 menit cukup untuk satu tugas kecil. Bawa charger."
+     "Waktu bisa digeser asal sebelum 17.00."
+    ]
+   },
+   {
+    "s": "16:15",
+    "e": "17:00",
+    "c": "kerja",
+    "t": "Kerja sesi 3: app client, lanjut phase",
+    "n": "Bawa laptop dan charger. Lanjutkan phase yang sedang berjalan.",
+    "d": [
+     "Lanjutkan dari catatan terakhir.",
+     "Tulis hasil hari ini dan titik mulai besok."
+    ],
+    "p": [
+     "45 menit cukup untuk satu tugas kecil. Bawa charger."
     ]
    },
    {
