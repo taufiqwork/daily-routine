@@ -9,7 +9,7 @@
      "e": "04:30",
      "c": "ibadah",
      "t": "Bangun & sholat Subuh",
-     "n": "Subuh masuk 03:41 (Imsak 03:26). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:02.",
+     "n": "Subuh masuk 03:56 (Imsak 03:41). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:16.",
      "d": [
       "Wudhu dan sholat Subuh.",
       "Minum 1–2 gelas air putih.",
@@ -148,7 +148,7 @@
     },
     {
      "s": "08:45",
-     "e": "11:24",
+     "e": "11:37",
      "c": "keluarga",
      "t": "Bersih-bersih rumah atau jalan-jalan keluarga",
      "n": "Hari tanpa deep work. Istirahat juga hak diri.",
@@ -162,8 +162,8 @@
      ]
     },
     {
-     "s": "11:24",
-     "e": "11:39",
+     "s": "11:37",
+     "e": "11:52",
      "c": "ibadah",
      "t": "Sholat Zuhur",
      "n": "",
@@ -175,7 +175,7 @@
      ]
     },
     {
-     "s": "11:39",
+     "s": "11:52",
      "e": "12:45",
      "c": "energi",
      "t": "Makan siang",
@@ -225,7 +225,7 @@
     },
     {
      "s": "13:30",
-     "e": "14:50",
+     "e": "15:02",
      "c": "keluarga",
      "t": "Waktu bebas: istirahat atau keluarga",
      "n": "",
@@ -238,11 +238,11 @@
      ]
     },
     {
-     "s": "14:50",
-     "e": "15:02",
+     "s": "15:02",
+     "e": "15:14",
      "c": "ibadah",
      "t": "Sholat Ashar",
-     "n": "Ashar masuk 14:50.",
+     "n": "Ashar masuk 15:02.",
      "d": [
       "Sholat Ashar tepat waktu.",
       "Peregangan ringan."
@@ -252,8 +252,8 @@
      ]
     },
     {
-     "s": "15:02",
-     "e": "17:40",
+     "s": "15:14",
+     "e": "17:52",
      "c": "keluarga",
      "t": "Waktu sore bersama keluarga",
      "n": "",
@@ -265,11 +265,11 @@
      ]
     },
     {
-     "s": "17:40",
+     "s": "17:52",
      "e": "19:15",
      "c": "ibadah",
      "t": "Maghrib, makan malam, Isya berjamaah",
-     "n": "Maghrib 17:40, Isya 18:55. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
+     "n": "Maghrib 17:52, Isya 19:07. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
      "d": [
       "Sholat Maghrib, makan malam bersama keluarga, sholat Isya berjamaah di masjid.",
       "Kalau makan sebelum Maghrib, baca Al-Qur'an sebelum Isya."
@@ -350,7 +350,7 @@
      "e": "21:30",
      "c": "energi",
      "t": "Siapkan sahur & alarm",
-     "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:00. Besok puasa sunnah.",
+     "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:15. Besok puasa sunnah.",
      "d": [
       "Siapkan kurma, air putih, dan menu sahur sederhana.",
       "Pasang alarm dan taruh HP di luar jangkauan tangan."
@@ -375,10 +375,10 @@
     },
     {
      "s": "21:45",
-     "e": "03:00",
+     "e": "03:15",
      "c": "energi",
      "t": "Tidur",
-     "n": "Bangun 03:00 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok.",
+     "n": "Bangun 03:15 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok.",
      "d": [
       "Wudhu, doa tidur, HP jauh dari tempat tidur."
      ],
@@ -395,11 +395,11 @@
    "name": "Senin",
    "items": [
     {
-     "s": "03:00",
-     "e": "03:27",
+     "s": "03:15",
+     "e": "03:42",
      "c": "energi",
      "t": "Sahur",
-     "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:27.",
+     "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:42.",
      "d": [
       "Minum 1–2 gelas air dulu.",
       "Makan: karbohidrat kompleks (nasi secukupnya, oatmeal, atau ubi), protein (telur, tempe, ikan), dan sayur atau buah.",
@@ -412,11 +412,11 @@
      ]
     },
     {
-     "s": "03:27",
-     "e": "03:42",
+     "s": "03:42",
+     "e": "03:57",
      "c": "ibadah",
      "t": "Imsak: berhenti makan & minum",
-     "n": "Imsak 03:27. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:42, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah.",
+     "n": "Imsak 03:42. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:57, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah.",
      "d": [
       "Imsak adalah batas kehati-hatian. Masih boleh minum seteguk dengan hati-hati sampai Subuh.",
       "Setelah Subuh masuk, berhenti makan dan minum sama sekali.",
@@ -427,11 +427,11 @@
      ]
     },
     {
-     "s": "03:42",
-     "e": "04:07",
+     "s": "03:57",
+     "e": "04:22",
      "c": "ibadah",
      "t": "Sholat Subuh",
-     "n": "Subuh masuk 03:42. Puasa sunnah dimulai.",
+     "n": "Subuh masuk 03:57. Puasa sunnah dimulai.",
      "d": [
       "Sholat Subuh, lalu dzikir pagi."
      ],
@@ -440,7 +440,7 @@
      ]
     },
     {
-     "s": "04:07",
+     "s": "04:22",
      "e": "04:45",
      "c": "ringan",
      "t": "Tilawah pribadi & dzikir pagi",
@@ -594,7 +594,7 @@
     },
     {
      "s": "11:15",
-     "e": "11:24",
+     "e": "11:37",
      "c": "ringan",
      "t": "Menunggu di rumah orang tua",
      "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
@@ -613,11 +613,11 @@
      ]
     },
     {
-     "s": "11:24",
-     "e": "11:34",
+     "s": "11:37",
+     "e": "11:47",
      "c": "ibadah",
      "t": "Sholat Dzuhur",
-     "n": "Dzuhur masuk 11:24, boleh sampai Ashar 14:50.",
+     "n": "Dzuhur masuk 11:37, boleh sampai Ashar 15:02.",
      "d": [
       "Sholat Dzuhur. Waktunya fleksibel: kerjakan kapan saja setelah masuk, selama sebelum Ashar."
      ],
@@ -626,28 +626,8 @@
      ]
     },
     {
-     "s": "11:34",
-     "e": "11:35",
-     "c": "ringan",
-     "t": "Menunggu di rumah orang tua",
-     "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
-     "d": [
-      "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-      "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-      "Tilawah pribadi 15–20 menit.",
-      "Balas pesan klien dan kirim kabar progres pagi tadi.",
-      "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-      "Admin: invoice dan jadwal meeting."
-     ],
-     "p": [
-      "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-      "Fatimah pulang 11.30. Pasang alarm supaya tidak telat.",
-      "Bawa charger dan headset."
-     ]
-    },
-    {
-     "s": "11:35",
-     "e": "12:00",
+     "s": "11:47",
+     "e": "12:12",
      "c": "belajar",
      "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
      "n": "",
@@ -663,7 +643,7 @@
      ]
     },
     {
-     "s": "12:00",
+     "s": "12:12",
      "e": "12:15",
      "c": "ringan",
      "t": "Menunggu di rumah orang tua",
@@ -725,7 +705,7 @@
     },
     {
      "s": "13:30",
-     "e": "14:50",
+     "e": "15:02",
      "c": "kerja",
      "t": "Kerja sesi 2",
      "n": "Revisi, lanjutan pekerjaan pagi, riset.",
@@ -739,11 +719,11 @@
      ]
     },
     {
-     "s": "14:50",
-     "e": "15:02",
+     "s": "15:02",
+     "e": "15:14",
      "c": "ibadah",
      "t": "Sholat Ashar",
-     "n": "Ashar masuk 14:50.",
+     "n": "Ashar masuk 15:02.",
      "d": [
       "Sholat Ashar tepat waktu.",
       "Peregangan ringan."
@@ -753,8 +733,8 @@
      ]
     },
     {
-     "s": "15:02",
-     "e": "17:40",
+     "s": "15:14",
+     "e": "17:52",
      "c": "keluarga",
      "t": "Waktu bersama anak",
      "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda.",
@@ -770,11 +750,11 @@
      ]
     },
     {
-     "s": "17:40",
-     "e": "18:05",
+     "s": "17:52",
+     "e": "18:17",
      "c": "ibadah",
      "t": "Berbuka (kurma + air), sholat Maghrib",
-     "n": "Maghrib masuk 17:40. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar.",
+     "n": "Maghrib masuk 17:52. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar.",
      "d": [
       "Batalkan puasa dengan 3 kurma dan air putih segera setelah Maghrib masuk.",
       "Sholat Maghrib.",
@@ -786,11 +766,11 @@
      ]
     },
     {
-     "s": "18:05",
+     "s": "18:17",
      "e": "19:15",
      "c": "ibadah",
      "t": "Makan malam & Isya berjamaah",
-     "n": "Isya masuk 18:56. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap.",
+     "n": "Isya masuk 19:07. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap.",
      "d": [
       "Makan pelan: sayur, protein, karbohidrat secukupnya.",
       "Minum 2–3 gelas air bertahap sampai tidur.",
@@ -935,7 +915,7 @@
      "e": "04:30",
      "c": "ibadah",
      "t": "Bangun & sholat Subuh",
-     "n": "Subuh masuk 03:39 (Imsak 03:24). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:00.",
+     "n": "Subuh masuk 03:53 (Imsak 03:38). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:13.",
      "d": [
       "Wudhu dan sholat Subuh.",
       "Minum 1–2 gelas air putih.",
@@ -1087,7 +1067,7 @@
     },
     {
      "s": "11:00",
-     "e": "11:21",
+     "e": "11:35",
      "c": "deep",
      "t": "Menunggu adik therapy: deep work atau kerja ringan",
      "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
@@ -1101,11 +1081,11 @@
      ]
     },
     {
-     "s": "11:21",
-     "e": "11:31",
+     "s": "11:35",
+     "e": "11:45",
      "c": "ibadah",
      "t": "Sholat Dzuhur",
-     "n": "Dzuhur masuk 11:21, boleh sampai Ashar 14:47.",
+     "n": "Dzuhur masuk 11:35, boleh sampai Ashar 15:00.",
      "d": [
       "Sholat Dzuhur. Waktunya fleksibel: kerjakan kapan saja setelah masuk, selama sebelum Ashar."
      ],
@@ -1114,8 +1094,8 @@
      ]
     },
     {
-     "s": "11:31",
-     "e": "11:56",
+     "s": "11:45",
+     "e": "12:10",
      "c": "belajar",
      "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
      "n": "",
@@ -1131,22 +1111,7 @@
      ]
     },
     {
-     "s": "11:56",
-     "e": "12:00",
-     "c": "deep",
-     "t": "Menunggu adik therapy: deep work atau kerja ringan",
-     "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
-     "d": [
-      "Pilih satu target: deep work kalau tempat tenang, kerja ringan kalau ramai.",
-      "Kerja ringan: balas pesan klien, admin, lamaran kerja, merapikan file."
-     ],
-     "p": [
-      "Pakai headset dan HP senyap.",
-      "Selesai 12.00, jangan mulai tugas baru yang tidak bisa dihentikan."
-     ]
-    },
-    {
-     "s": "12:00",
+     "s": "12:10",
      "e": "12:45",
      "c": "keluarga",
      "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
@@ -1210,7 +1175,7 @@
     },
     {
      "s": "13:40",
-     "e": "14:47",
+     "e": "15:00",
      "c": "kerja",
      "t": "Kerja sesi 2",
      "n": "Revisi, lanjutan pekerjaan pagi, riset.",
@@ -1224,11 +1189,11 @@
      ]
     },
     {
-     "s": "14:47",
-     "e": "14:59",
+     "s": "15:00",
+     "e": "15:12",
      "c": "ibadah",
      "t": "Sholat Ashar",
-     "n": "Ashar masuk 14:47.",
+     "n": "Ashar masuk 15:00.",
      "d": [
       "Sholat Ashar tepat waktu.",
       "Peregangan ringan."
@@ -1238,8 +1203,8 @@
      ]
     },
     {
-     "s": "14:59",
-     "e": "17:37",
+     "s": "15:12",
+     "e": "17:50",
      "c": "keluarga",
      "t": "Waktu bersama anak",
      "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda.",
@@ -1255,11 +1220,11 @@
      ]
     },
     {
-     "s": "17:37",
+     "s": "17:50",
      "e": "19:15",
      "c": "ibadah",
      "t": "Maghrib, makan malam, Isya berjamaah",
-     "n": "Maghrib 17:37, Isya 18:52. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
+     "n": "Maghrib 17:50, Isya 19:06. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
      "d": [
       "Sholat Maghrib, makan malam bersama keluarga, sholat Isya berjamaah di masjid.",
       "Kalau makan sebelum Maghrib, baca Al-Qur'an sebelum Isya."
@@ -1389,7 +1354,7 @@
      "e": "04:30",
      "c": "ibadah",
      "t": "Bangun & sholat Subuh",
-     "n": "Subuh masuk 03:40 (Imsak 03:25). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:00.",
+     "n": "Subuh masuk 03:54 (Imsak 03:39). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:14.",
      "d": [
       "Wudhu dan sholat Subuh.",
       "Minum 1–2 gelas air putih.",
@@ -1577,39 +1542,6 @@
     },
     {
      "s": "11:15",
-     "e": "11:22",
-     "c": "ringan",
-     "t": "Menunggu di rumah orang tua",
-     "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja.",
-     "d": [
-      "Sholat Zuhur di sini kalau waktunya sudah masuk.",
-      "10 menit: buka Frasa di HP, ulas kartu jatuh tempo.",
-      "Tilawah pribadi 15–20 menit.",
-      "Balas pesan klien dan kirim kabar progres pagi tadi.",
-      "Lamaran kerja: cari lowongan, kirim 1 lamaran, perbarui profil LinkedIn.",
-      "Admin: invoice dan jadwal meeting."
-     ],
-     "p": [
-      "Pilih tugas 5–15 menit yang bisa dihentikan kapan saja.",
-      "Fatimah pulang 11.30. Pasang alarm supaya tidak telat.",
-      "Bawa charger dan headset."
-     ]
-    },
-    {
-     "s": "11:22",
-     "e": "11:32",
-     "c": "ibadah",
-     "t": "Sholat Dzuhur",
-     "n": "Dzuhur masuk 11:22, boleh sampai Ashar 14:47.",
-     "d": [
-      "Sholat Dzuhur. Waktunya fleksibel: kerjakan kapan saja setelah masuk, selama sebelum Ashar."
-     ],
-     "p": [
-      "Jangan sampai mepet Ashar. Jadikan sholat ini patokan istirahat tengah hari."
-     ]
-    },
-    {
-     "s": "11:32",
      "e": "11:35",
      "c": "ringan",
      "t": "Menunggu di rumah orang tua",
@@ -1630,7 +1562,20 @@
     },
     {
      "s": "11:35",
-     "e": "12:00",
+     "e": "11:45",
+     "c": "ibadah",
+     "t": "Sholat Dzuhur",
+     "n": "Dzuhur masuk 11:35, boleh sampai Ashar 15:01.",
+     "d": [
+      "Sholat Dzuhur. Waktunya fleksibel: kerjakan kapan saja setelah masuk, selama sebelum Ashar."
+     ],
+     "p": [
+      "Jangan sampai mepet Ashar. Jadikan sholat ini patokan istirahat tengah hari."
+     ]
+    },
+    {
+     "s": "11:45",
+     "e": "12:10",
      "c": "belajar",
      "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
      "n": "",
@@ -1646,7 +1591,7 @@
      ]
     },
     {
-     "s": "12:00",
+     "s": "12:10",
      "e": "12:15",
      "c": "ringan",
      "t": "Menunggu di rumah orang tua",
@@ -1729,7 +1674,7 @@
     },
     {
      "s": "13:40",
-     "e": "14:47",
+     "e": "15:01",
      "c": "kerja",
      "t": "Kerja sesi 2 (lebih pendek)",
      "n": "Revisi atau lanjutan pekerjaan pagi.",
@@ -1743,11 +1688,11 @@
      ]
     },
     {
-     "s": "14:47",
-     "e": "14:59",
+     "s": "15:01",
+     "e": "15:10",
      "c": "ibadah",
      "t": "Sholat Ashar di rumah",
-     "n": "Ashar masuk 14:47.",
+     "n": "Ashar masuk 15:01.",
      "d": [
       "Sholat Ashar di rumah sebelum berangkat.",
       "Peregangan ringan."
@@ -1757,7 +1702,7 @@
      ]
     },
     {
-     "s": "14:59",
+     "s": "15:10",
      "e": "15:15",
      "c": "keluarga",
      "t": "Siapkan anak & perlengkapan renang",
@@ -1832,7 +1777,7 @@
     },
     {
      "s": "16:50",
-     "e": "17:38",
+     "e": "17:51",
      "c": "keluarga",
      "t": "Jemput les, bantu anak bersih-bersih, pulang",
      "n": "",
@@ -1845,11 +1790,11 @@
      ]
     },
     {
-     "s": "17:38",
+     "s": "17:51",
      "e": "19:15",
      "c": "ibadah",
      "t": "Maghrib, makan malam, Isya berjamaah",
-     "n": "Maghrib 17:38, Isya 18:53. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
+     "n": "Maghrib 17:51, Isya 19:06. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
      "d": [
       "Sholat Maghrib, makan malam bersama keluarga, sholat Isya berjamaah di masjid.",
       "Kalau makan sebelum Maghrib, baca Al-Qur'an sebelum Isya."
@@ -1944,7 +1889,7 @@
      "e": "21:30",
      "c": "energi",
      "t": "Siapkan sahur & alarm",
-     "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:00. Besok puasa sunnah.",
+     "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:10. Besok puasa sunnah.",
      "d": [
       "Siapkan kurma, air putih, dan menu sahur sederhana.",
       "Pasang alarm dan taruh HP di luar jangkauan tangan."
@@ -1969,10 +1914,10 @@
     },
     {
      "s": "21:45",
-     "e": "03:00",
+     "e": "03:10",
      "c": "energi",
      "t": "Tidur",
-     "n": "Bangun 03:00 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok.",
+     "n": "Bangun 03:10 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok.",
      "d": [
       "Wudhu, doa tidur, HP jauh dari tempat tidur."
      ],
@@ -1989,11 +1934,11 @@
    "name": "Kamis",
    "items": [
     {
-     "s": "03:00",
-     "e": "03:25",
+     "s": "03:10",
+     "e": "03:39",
      "c": "energi",
      "t": "Sahur",
-     "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:25.",
+     "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:39.",
      "d": [
       "Minum 1–2 gelas air dulu.",
       "Makan: karbohidrat kompleks (nasi secukupnya, oatmeal, atau ubi), protein (telur, tempe, ikan), dan sayur atau buah.",
@@ -2006,11 +1951,11 @@
      ]
     },
     {
-     "s": "03:25",
-     "e": "03:40",
+     "s": "03:39",
+     "e": "03:54",
      "c": "ibadah",
      "t": "Imsak: berhenti makan & minum",
-     "n": "Imsak 03:25. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:40, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah.",
+     "n": "Imsak 03:39. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:54, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah.",
      "d": [
       "Imsak adalah batas kehati-hatian. Masih boleh minum seteguk dengan hati-hati sampai Subuh.",
       "Setelah Subuh masuk, berhenti makan dan minum sama sekali.",
@@ -2021,11 +1966,11 @@
      ]
     },
     {
-     "s": "03:40",
-     "e": "04:05",
+     "s": "03:54",
+     "e": "04:19",
      "c": "ibadah",
      "t": "Sholat Subuh",
-     "n": "Subuh masuk 03:40. Puasa sunnah dimulai.",
+     "n": "Subuh masuk 03:54. Puasa sunnah dimulai.",
      "d": [
       "Sholat Subuh, lalu dzikir pagi."
      ],
@@ -2034,7 +1979,7 @@
      ]
     },
     {
-     "s": "04:05",
+     "s": "04:19",
      "e": "04:45",
      "c": "ringan",
      "t": "Tilawah pribadi & dzikir pagi",
@@ -2214,7 +2159,7 @@
     },
     {
      "s": "11:00",
-     "e": "11:22",
+     "e": "11:36",
      "c": "deep",
      "t": "Menunggu adik therapy: deep work atau kerja ringan",
      "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
@@ -2228,11 +2173,11 @@
      ]
     },
     {
-     "s": "11:22",
-     "e": "11:32",
+     "s": "11:36",
+     "e": "11:46",
      "c": "ibadah",
      "t": "Sholat Dzuhur",
-     "n": "Dzuhur masuk 11:22, boleh sampai Ashar 14:48.",
+     "n": "Dzuhur masuk 11:36, boleh sampai Ashar 15:01.",
      "d": [
       "Sholat Dzuhur. Waktunya fleksibel: kerjakan kapan saja setelah masuk, selama sebelum Ashar."
      ],
@@ -2241,8 +2186,8 @@
      ]
     },
     {
-     "s": "11:32",
-     "e": "11:57",
+     "s": "11:46",
+     "e": "12:11",
      "c": "belajar",
      "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
      "n": "",
@@ -2258,22 +2203,7 @@
      ]
     },
     {
-     "s": "11:57",
-     "e": "12:00",
-     "c": "deep",
-     "t": "Menunggu adik therapy: deep work atau kerja ringan",
-     "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja.",
-     "d": [
-      "Pilih satu target: deep work kalau tempat tenang, kerja ringan kalau ramai.",
-      "Kerja ringan: balas pesan klien, admin, lamaran kerja, merapikan file."
-     ],
-     "p": [
-      "Pakai headset dan HP senyap.",
-      "Selesai 12.00, jangan mulai tugas baru yang tidak bisa dihentikan."
-     ]
-    },
-    {
-     "s": "12:00",
+     "s": "12:11",
      "e": "12:45",
      "c": "keluarga",
      "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
@@ -2316,7 +2246,7 @@
     },
     {
      "s": "13:30",
-     "e": "14:48",
+     "e": "15:01",
      "c": "kerja",
      "t": "Kerja sesi 2",
      "n": "Revisi, lanjutan pekerjaan pagi, riset.",
@@ -2330,11 +2260,11 @@
      ]
     },
     {
-     "s": "14:48",
-     "e": "15:00",
+     "s": "15:01",
+     "e": "15:13",
      "c": "ibadah",
      "t": "Sholat Ashar",
-     "n": "Ashar masuk 14:48.",
+     "n": "Ashar masuk 15:01.",
      "d": [
       "Sholat Ashar tepat waktu.",
       "Peregangan ringan."
@@ -2344,8 +2274,8 @@
      ]
     },
     {
-     "s": "15:00",
-     "e": "17:38",
+     "s": "15:13",
+     "e": "17:51",
      "c": "keluarga",
      "t": "Waktu bersama anak",
      "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda.",
@@ -2361,11 +2291,11 @@
      ]
     },
     {
-     "s": "17:38",
-     "e": "18:03",
+     "s": "17:51",
+     "e": "18:16",
      "c": "ibadah",
      "t": "Berbuka (kurma + air), sholat Maghrib",
-     "n": "Maghrib masuk 17:38. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar.",
+     "n": "Maghrib masuk 17:51. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar.",
      "d": [
       "Batalkan puasa dengan 3 kurma dan air putih segera setelah Maghrib masuk.",
       "Sholat Maghrib.",
@@ -2377,11 +2307,11 @@
      ]
     },
     {
-     "s": "18:03",
+     "s": "18:16",
      "e": "19:00",
      "c": "ibadah",
      "t": "Makan malam & Isya berjamaah",
-     "n": "Isya masuk 18:53. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap.",
+     "n": "Isya masuk 19:06. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap.",
      "d": [
       "Makan pelan: sayur, protein, karbohidrat secukupnya.",
       "Minum 2–3 gelas air bertahap sampai tidur.",
@@ -2489,7 +2419,7 @@
      "e": "04:30",
      "c": "ibadah",
      "t": "Bangun & sholat Subuh",
-     "n": "Subuh masuk 03:40 (Imsak 03:25). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:01.",
+     "n": "Subuh masuk 03:55 (Imsak 03:40). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:15.",
      "d": [
       "Wudhu dan sholat Subuh.",
       "Minum 1–2 gelas air putih.",
@@ -2719,7 +2649,7 @@
     },
     {
      "s": "13:25",
-     "e": "14:49",
+     "e": "15:01",
      "c": "kerja",
      "t": "Kerja sesi 2",
      "n": "Revisi atau lanjutan pekerjaan pagi.",
@@ -2733,11 +2663,11 @@
      ]
     },
     {
-     "s": "14:49",
-     "e": "15:01",
+     "s": "15:01",
+     "e": "15:10",
      "c": "ibadah",
      "t": "Sholat Ashar di rumah",
-     "n": "Ashar masuk 14:49.",
+     "n": "Ashar masuk 15:01.",
      "d": [
       "Sholat Ashar di rumah sebelum berangkat.",
       "Peregangan ringan."
@@ -2747,7 +2677,7 @@
      ]
     },
     {
-     "s": "15:01",
+     "s": "15:10",
      "e": "15:15",
      "c": "keluarga",
      "t": "Siapkan anak & perlengkapan renang",
@@ -2822,7 +2752,7 @@
     },
     {
      "s": "16:50",
-     "e": "17:39",
+     "e": "17:51",
      "c": "keluarga",
      "t": "Jemput les, bantu anak bersih-bersih, pulang",
      "n": "",
@@ -2835,11 +2765,11 @@
      ]
     },
     {
-     "s": "17:39",
+     "s": "17:51",
      "e": "19:15",
      "c": "ibadah",
      "t": "Maghrib, makan malam, Isya berjamaah",
-     "n": "Maghrib 17:39, Isya 18:54. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
+     "n": "Maghrib 17:51, Isya 19:06. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
      "d": [
       "Sholat Maghrib, makan malam bersama keluarga, sholat Isya berjamaah di masjid.",
       "Kalau makan sebelum Maghrib, baca Al-Qur'an sebelum Isya."
@@ -2966,7 +2896,7 @@
      "e": "04:30",
      "c": "ibadah",
      "t": "Bangun & sholat Subuh",
-     "n": "Subuh masuk 03:41 (Imsak 03:26). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:01.",
+     "n": "Subuh masuk 03:55 (Imsak 03:40). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:15.",
      "d": [
       "Wudhu dan sholat Subuh.",
       "Minum 1–2 gelas air putih.",
@@ -3176,7 +3106,7 @@
     },
     {
      "s": "13:55",
-     "e": "14:49",
+     "e": "15:01",
      "c": "kerja",
      "t": "Kerja sesi 2 atau review pekan",
      "n": "Rapikan file, kirim progres ke klien. Kalau ada ujian Tilawati (sekitar 14.00–15.00), sesi ini dipendekkan.",
@@ -3190,11 +3120,11 @@
      ]
     },
     {
-     "s": "14:49",
-     "e": "15:01",
+     "s": "15:01",
+     "e": "15:13",
      "c": "ibadah",
      "t": "Sholat Ashar",
-     "n": "Ashar masuk 14:49.",
+     "n": "Ashar masuk 15:01.",
      "d": [
       "Sholat Ashar tepat waktu.",
       "Peregangan ringan."
@@ -3204,7 +3134,7 @@
      ]
     },
     {
-     "s": "15:01",
+     "s": "15:13",
      "e": "16:00",
      "c": "keluarga",
      "t": "Santai bersama keluarga, bersiap",
@@ -3218,7 +3148,7 @@
     },
     {
      "s": "16:00",
-     "e": "17:39",
+     "e": "17:52",
      "c": "ibadah",
      "t": "Kumpul & tausiah pekanan bersama teman",
      "n": "",
@@ -3230,11 +3160,11 @@
      ]
     },
     {
-     "s": "17:39",
+     "s": "17:52",
      "e": "19:15",
      "c": "ibadah",
      "t": "Maghrib, makan malam, Isya berjamaah",
-     "n": "Maghrib 17:39, Isya 18:54. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
+     "n": "Maghrib 17:52, Isya 19:07. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya.",
      "d": [
       "Sholat Maghrib, makan malam bersama keluarga, sholat Isya berjamaah di masjid.",
       "Kalau makan sebelum Maghrib, baca Al-Qur'an sebelum Isya."
@@ -8156,15 +8086,15 @@
     "s": "10:25",
     "e": "11:15",
     "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
+    "t": "Berangkat, jemput Nuha & Fatimah (pulang 11.00)",
     "n": "Berangkat paling lambat 10.30."
    },
    {
     "s": "11:15",
     "e": "11:21",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00, dan Faruq libur sampai 9 Desember. Dzuhur dan Inggris sesi 1 ada di blok ini."
    },
    {
     "s": "11:21",
@@ -8176,9 +8106,9 @@
    {
     "s": "11:31",
     "e": "11:35",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00, dan Faruq libur sampai 9 Desember. Dzuhur dan Inggris sesi 1 ada di blok ini."
    },
    {
     "s": "11:35",
@@ -8189,17 +8119,10 @@
    },
    {
     "s": "12:00",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
     "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00, dan Faruq libur sampai 9 Desember. Dzuhur dan Inggris sesi 1 ada di blok ini."
    },
    {
     "s": "12:45",
@@ -8307,13 +8230,13 @@
     "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
    }
   ],
-  "2026-12-15": [
+  "2026-12-08": [
    {
     "s": "04:00",
     "e": "04:30",
     "c": "ibadah",
     "t": "Bangun & sholat Subuh",
-    "n": "Subuh masuk 03:42 (Imsak 03:27). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:03."
+    "n": "Subuh masuk 03:39 (Imsak 03:24). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:00."
    },
    {
     "s": "04:30",
@@ -8380,30 +8303,30 @@
    },
    {
     "s": "11:00",
-    "e": "11:25",
-    "c": "deep",
-    "t": "Menunggu adik therapy: deep work atau kerja ringan",
-    "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja."
+    "e": "11:40",
+    "c": "keluarga",
+    "t": "Antar Nuha & Fatimah pulang dari tempat terapi",
+    "n": "Kakek membawa Nuha dan Fatimah ke tempat terapi sekitar 11.00. Antar mereka pulang, lalu kembali ke tempat terapi sekitar 11.40."
    },
    {
-    "s": "11:25",
-    "e": "11:35",
+    "s": "11:40",
+    "e": "11:50",
     "c": "ibadah",
     "t": "Sholat Dzuhur",
-    "n": "Dzuhur masuk 11:25, boleh sampai Ashar 14:51."
+    "n": "Dzuhur masuk 11:21, boleh sampai Ashar 14:47."
    },
    {
-    "s": "11:35",
+    "s": "11:50",
     "e": "12:00",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
+    "c": "ringan",
+    "t": "Menunggu adik therapy",
+    "n": "Waktu tunggu singkat: balas pesan atau istirahat."
    },
    {
     "s": "12:00",
     "e": "12:45",
     "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+    "t": "Pulang dari therapy",
     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
    },
    {
@@ -8428,7 +8351,1505 @@
     "n": "Pasang alarm. Jangan lebih dari 30 menit."
    },
    {
+    "s": "13:35",
+    "e": "14:00",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "14:00",
+    "e": "14:47",
+    "c": "kerja",
+    "t": "Kerja sesi 2",
+    "n": "Revisi, lanjutan pekerjaan pagi, riset."
+   },
+   {
+    "s": "14:47",
+    "e": "14:59",
+    "c": "ibadah",
+    "t": "Sholat Ashar",
+    "n": "Ashar masuk 14:47."
+   },
+   {
+    "s": "14:59",
+    "e": "17:37",
+    "c": "keluarga",
+    "t": "Waktu bersama anak",
+    "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda."
+   },
+   {
+    "s": "17:37",
+    "e": "19:15",
+    "c": "ibadah",
+    "t": "Maghrib, makan malam, Isya berjamaah",
+    "n": "Maghrib 17:37, Isya 18:52. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
+   },
+   {
+    "s": "19:15",
+    "e": "19:30",
+    "c": "ringan",
+    "t": "Peregangan setelah makan malam",
+    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
+   },
+   {
+    "s": "19:30",
+    "e": "20:00",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam",
+    "n": ""
+   },
+   {
+    "s": "20:00",
+    "e": "20:30",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "20:30",
+    "e": "21:00",
+    "c": "ringan",
+    "t": "Tilawah pribadi + rencana besok",
+    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "21:00",
+    "e": "21:30",
+    "c": "keluarga",
+    "t": "Waktu keluarga & santai",
+    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
+   },
+   {
+    "s": "21:30",
+    "e": "21:45",
+    "c": "energi",
+    "t": "Bersiap tidur",
+    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
+   },
+   {
+    "s": "21:45",
+    "e": "04:00",
+    "c": "energi",
+    "t": "Tidur",
+    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
+   }
+  ],
+  "2026-12-09": [
+   {
+    "s": "04:00",
+    "e": "04:30",
+    "c": "ibadah",
+    "t": "Bangun & sholat Subuh",
+    "n": "Subuh masuk 03:40 (Imsak 03:25). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:00."
+   },
+   {
+    "s": "04:30",
+    "e": "05:15",
+    "c": "ringan",
+    "t": "Tilawah pribadi & siapkan setoran",
+    "n": "Tilawah dan siapkan daftar peserta."
+   },
+   {
+    "s": "05:15",
+    "e": "06:00",
+    "c": "tilawati",
+    "t": "Tilawati: setoran pagi",
+    "n": ""
+   },
+   {
+    "s": "06:00",
+    "e": "06:20",
+    "c": "energi",
+    "t": "Sarapan + cek pesan singkat",
+    "n": "Sarapan berprotein, lihat Panduan: Menu. Cek pesan maksimal 5 menit."
+   },
+   {
+    "s": "06:20",
+    "e": "06:30",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah sarapan",
+    "n": "Jalan ringan dan peregangan bahu serta leher. Tidak perlu berkeringat."
+   },
+   {
+    "s": "06:30",
+    "e": "07:30",
+    "c": "keluarga",
+    "t": "Antar sekolah (jika giliran)",
+    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+   },
+   {
+    "s": "07:30",
+    "e": "09:00",
+    "c": "deep",
+    "t": "Deep work",
+    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+   },
+   {
+    "s": "09:00",
+    "e": "09:10",
+    "c": "energi",
+    "t": "Jeda segar anti-kantuk",
+    "n": "Berdiri, minum 1 gelas air, cuci muka atau wudhu, jalan 3 menit di tempat terang."
+   },
+   {
+    "s": "09:10",
+    "e": "10:00",
+    "c": "deep",
+    "t": "Deep work, sesi 2",
+    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+   },
+   {
+    "s": "10:00",
+    "e": "10:10",
+    "c": "energi",
+    "t": "Peregangan ringan",
+    "n": "Latihan nanti sore sambil menunggu les renang. Sekarang cukup peregangan."
+   },
+   {
+    "s": "10:10",
+    "e": "10:25",
+    "c": "keluarga",
+    "t": "Bersiap berangkat",
+    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
+   },
+   {
+    "s": "10:25",
+    "e": "11:15",
+    "c": "keluarga",
+    "t": "Berangkat, jemput Nuha & Fatimah (pulang 11.00)",
+    "n": "Berangkat paling lambat 10.30."
+   },
+   {
+    "s": "11:15",
+    "e": "11:22",
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00, dan Faruq libur sampai 9 Desember. Dzuhur dan Inggris sesi 1 ada di blok ini."
+   },
+   {
+    "s": "11:22",
+    "e": "11:32",
+    "c": "ibadah",
+    "t": "Sholat Dzuhur",
+    "n": "Dzuhur masuk 11:22, boleh sampai Ashar 14:47."
+   },
+   {
+    "s": "11:32",
+    "e": "11:35",
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00, dan Faruq libur sampai 9 Desember. Dzuhur dan Inggris sesi 1 ada di blok ini."
+   },
+   {
+    "s": "11:35",
+    "e": "12:00",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "12:00",
+    "e": "12:45",
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00, dan Faruq libur sampai 9 Desember. Dzuhur dan Inggris sesi 1 ada di blok ini."
+   },
+   {
+    "s": "12:45",
+    "e": "13:05",
+    "c": "energi",
+    "t": "Makan siang",
+    "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya."
+   },
+   {
+    "s": "13:05",
+    "e": "13:15",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah makan siang",
+    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
+   },
+   {
+    "s": "13:15",
+    "e": "13:35",
+    "c": "energi",
+    "t": "Qailulah 20 menit",
+    "n": "Pasang alarm. Jangan lebih dari 30 menit."
+   },
+   {
     "s": "13:40",
+    "e": "14:47",
+    "c": "kerja",
+    "t": "Kerja sesi 2 (lebih pendek)",
+    "n": "Revisi atau lanjutan pekerjaan pagi."
+   },
+   {
+    "s": "14:47",
+    "e": "14:59",
+    "c": "ibadah",
+    "t": "Sholat Ashar di rumah",
+    "n": "Ashar masuk 14:47."
+   },
+   {
+    "s": "14:59",
+    "e": "15:15",
+    "c": "keluarga",
+    "t": "Siapkan anak & perlengkapan renang",
+    "n": ""
+   },
+   {
+    "s": "15:15",
+    "e": "15:45",
+    "c": "keluarga",
+    "t": "Berangkat antar les renang",
+    "n": ""
+   },
+   {
+    "s": "15:45",
+    "e": "15:55",
+    "c": "ringan",
+    "t": "Pulang ke rumah",
+    "n": "Langsung pulang, tidak ke rumah orang tua. Ganti baju olahraga dan siapkan air minum."
+   },
+   {
+    "s": "15:55",
+    "e": "16:40",
+    "c": "energi",
+    "t": "Latihan di rumah",
+    "n": "Buka pelacak Latihan Taufiq dan ikuti urutannya: pemanasan, latihan inti, pendinginan."
+   },
+   {
+    "s": "16:40",
+    "e": "16:50",
+    "c": "energi",
+    "t": "Mandi cepat & berangkat jemput",
+    "n": "Mandi singkat, ganti baju, bawa handuk dan baju bersih untuk anak-anak."
+   },
+   {
+    "s": "16:50",
+    "e": "17:38",
+    "c": "keluarga",
+    "t": "Jemput les, bantu anak bersih-bersih, pulang",
+    "n": ""
+   },
+   {
+    "s": "17:38",
+    "e": "19:15",
+    "c": "ibadah",
+    "t": "Maghrib, makan malam, Isya berjamaah",
+    "n": "Maghrib 17:38, Isya 18:53. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
+   },
+   {
+    "s": "19:15",
+    "e": "19:30",
+    "c": "ringan",
+    "t": "Peregangan setelah makan malam",
+    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
+   },
+   {
+    "s": "19:30",
+    "e": "20:00",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam",
+    "n": ""
+   },
+   {
+    "s": "20:00",
+    "e": "20:30",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "20:30",
+    "e": "21:00",
+    "c": "ringan",
+    "t": "Tilawah pribadi + rencana besok",
+    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "21:00",
+    "e": "21:15",
+    "c": "keluarga",
+    "t": "Waktu keluarga & santai",
+    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
+   },
+   {
+    "s": "21:15",
+    "e": "21:30",
+    "c": "energi",
+    "t": "Siapkan sahur & alarm",
+    "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:00. Besok puasa sunnah."
+   },
+   {
+    "s": "21:30",
+    "e": "21:45",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "21:45",
+    "e": "03:00",
+    "c": "energi",
+    "t": "Tidur",
+    "n": "Bangun 03:00 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok."
+   }
+  ],
+  "2026-12-10": [
+   {
+    "s": "03:00",
+    "e": "03:25",
+    "c": "energi",
+    "t": "Sahur",
+    "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:25."
+   },
+   {
+    "s": "03:25",
+    "e": "03:40",
+    "c": "ibadah",
+    "t": "Imsak: berhenti makan & minum",
+    "n": "Imsak 03:25. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:40, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah."
+   },
+   {
+    "s": "03:40",
+    "e": "04:05",
+    "c": "ibadah",
+    "t": "Sholat Subuh",
+    "n": "Subuh masuk 03:40. Puasa sunnah dimulai."
+   },
+   {
+    "s": "04:05",
+    "e": "04:45",
+    "c": "ringan",
+    "t": "Tilawah pribadi & dzikir pagi",
+    "n": "Tenang dan pelan. Hemat tenaga untuk hari puasa."
+   },
+   {
+    "s": "04:45",
+    "e": "05:05",
+    "c": "energi",
+    "t": "Tidur singkat (opsional)",
+    "n": "Pasang alarm 05.05."
+   },
+   {
+    "s": "05:05",
+    "e": "05:15",
+    "c": "ringan",
+    "t": "Wudhu & siapkan setoran",
+    "n": "Siapkan daftar peserta."
+   },
+   {
+    "s": "05:15",
+    "e": "06:00",
+    "c": "tilawati",
+    "t": "Tilawati: setoran pagi",
+    "n": "Bicara pelan dan hemat tenaga. Bawa botol air di meja untuk setelah Maghrib, bukan untuk diminum sekarang."
+   },
+   {
+    "s": "06:00",
+    "e": "06:30",
+    "c": "energi",
+    "t": "Mandi, bersiap & cek pesan singkat",
+    "n": "Tanpa sarapan hari ini (puasa). Cek pesan maksimal 10 menit."
+   },
+   {
+    "s": "06:30",
+    "e": "07:30",
+    "c": "keluarga",
+    "t": "Antar sekolah (jika giliran)",
+    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+   },
+   {
+    "s": "07:30",
+    "e": "09:00",
+    "c": "deep",
+    "t": "Deep work",
+    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+   },
+   {
+    "s": "09:00",
+    "e": "09:10",
+    "c": "energi",
+    "t": "Jeda segar anti-kantuk",
+    "n": "Berdiri, wudhu atau cuci muka dengan air dingin, dekat jendela atau di luar 3 menit. Tanpa minum karena puasa."
+   },
+   {
+    "s": "09:10",
+    "e": "09:40",
+    "c": "deep",
+    "t": "Deep work, sesi 2",
+    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+   },
+   {
+    "s": "09:40",
+    "e": "10:25",
+    "c": "keluarga",
+    "t": "Berangkat, jemput Faruq (pulang 10.00, jika giliran)",
+    "n": "Kalau bukan giliran Anda, lanjutkan deep work sampai 10.25."
+   },
+   {
+    "s": "10:25",
+    "e": "11:00",
+    "c": "keluarga",
+    "t": "Berangkat, antar adik therapy",
+    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek."
+   },
+   {
+    "s": "11:00",
+    "e": "11:40",
+    "c": "keluarga",
+    "t": "Antar Nuha & Fatimah pulang dari tempat terapi",
+    "n": "Kakek membawa Nuha dan Fatimah ke tempat terapi sekitar 11.00. Antar mereka pulang, lalu kembali ke tempat terapi sekitar 11.40."
+   },
+   {
+    "s": "11:40",
+    "e": "11:50",
+    "c": "ibadah",
+    "t": "Sholat Dzuhur",
+    "n": "Dzuhur masuk 11:22, boleh sampai Ashar 14:48."
+   },
+   {
+    "s": "11:50",
+    "e": "12:00",
+    "c": "ringan",
+    "t": "Menunggu adik therapy",
+    "n": "Waktu tunggu singkat: balas pesan atau istirahat."
+   },
+   {
+    "s": "12:00",
+    "e": "12:45",
+    "c": "keluarga",
+    "t": "Pulang dari therapy",
+    "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
+   },
+   {
+    "s": "12:45",
+    "e": "13:00",
+    "c": "energi",
+    "t": "Istirahat tenang & wudhu (tanpa makan)",
+    "n": "Waktu makan siang digantikan istirahat. Duduk tenang, jauhi layar dan bau makanan."
+   },
+   {
+    "s": "13:00",
+    "e": "13:30",
+    "c": "energi",
+    "t": "Qailulah 30 menit (puasa)",
+    "n": "Pasang alarm. Tidur siang membantu menjaga tenaga di hari puasa."
+   },
+   {
+    "s": "13:30",
+    "e": "13:55",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "13:55",
+    "e": "14:48",
+    "c": "kerja",
+    "t": "Kerja sesi 2",
+    "n": "Revisi, lanjutan pekerjaan pagi, riset."
+   },
+   {
+    "s": "14:48",
+    "e": "15:00",
+    "c": "ibadah",
+    "t": "Sholat Ashar",
+    "n": "Ashar masuk 14:48."
+   },
+   {
+    "s": "15:00",
+    "e": "17:38",
+    "c": "keluarga",
+    "t": "Waktu bersama anak",
+    "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda."
+   },
+   {
+    "s": "17:38",
+    "e": "18:03",
+    "c": "ibadah",
+    "t": "Berbuka (kurma + air), sholat Maghrib",
+    "n": "Maghrib masuk 17:38. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar."
+   },
+   {
+    "s": "18:03",
+    "e": "19:00",
+    "c": "ibadah",
+    "t": "Makan malam & Isya berjamaah",
+    "n": "Isya masuk 18:53. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap."
+   },
+   {
+    "s": "19:00",
+    "e": "20:15",
+    "c": "ibadah",
+    "t": "Mengisi kelas fiqih",
+    "n": "Rutin setiap Kamis malam, 19.00–20.15."
+   },
+   {
+    "s": "20:15",
+    "e": "20:45",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "20:45",
+    "e": "21:15",
+    "c": "ringan",
+    "t": "Tilawah pribadi + rencana besok",
+    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "21:15",
+    "e": "21:30",
+    "c": "energi",
+    "t": "Bersiap tidur",
+    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
+   },
+   {
+    "s": "21:30",
+    "e": "21:45",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam",
+    "n": ""
+   },
+   {
+    "s": "21:45",
+    "e": "04:00",
+    "c": "energi",
+    "t": "Tidur",
+    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
+   }
+  ],
+  "2026-12-11": [
+   {
+    "s": "04:00",
+    "e": "04:30",
+    "c": "ibadah",
+    "t": "Bangun & sholat Subuh",
+    "n": "Subuh masuk 03:40 (Imsak 03:25). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:01."
+   },
+   {
+    "s": "04:30",
+    "e": "05:00",
+    "c": "ringan",
+    "t": "Tilawah pribadi & dzikir pagi",
+    "n": "Tanpa setoran pagi hari ini, jadi tilawah dilakukan untuk diri sendiri."
+   },
+   {
+    "s": "05:00",
+    "e": "06:00",
+    "c": "deep",
+    "t": "Deep work pagi (awal)",
+    "n": "Blok tambahan karena Tilawati pagi hanya Rabu, Kamis, dan Sabtu. HP senyap. Kalau masih mengantuk, kerjakan yang ringan dulu: outline atau riset."
+   },
+   {
+    "s": "06:00",
+    "e": "06:20",
+    "c": "energi",
+    "t": "Sarapan + cek pesan singkat",
+    "n": "Sarapan berprotein, lihat Panduan: Menu. Cek pesan maksimal 5 menit."
+   },
+   {
+    "s": "06:20",
+    "e": "06:30",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah sarapan",
+    "n": "Jalan ringan dan peregangan bahu serta leher. Tidak perlu berkeringat."
+   },
+   {
+    "s": "06:30",
+    "e": "07:30",
+    "c": "keluarga",
+    "t": "Antar sekolah (jika giliran)",
+    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+   },
+   {
+    "s": "07:30",
+    "e": "08:45",
+    "c": "deep",
+    "t": "Deep work (75 menit)",
+    "n": "Pilih tugas kecil yang selesai dalam 75 menit."
+   },
+   {
+    "s": "08:45",
+    "e": "09:00",
+    "c": "keluarga",
+    "t": "Bersiap berangkat",
+    "n": "Toilet, cuci muka, ganti baju, panaskan mobil, siapkan bawaan."
+   },
+   {
+    "s": "09:00",
+    "e": "10:30",
+    "c": "keluarga",
+    "t": "Jemput Nuha, Fatimah & Faruq (pulang 09.30 & 10.00)",
+    "n": "Paling lambat berangkat 09.10. Satu perjalanan: Faruq menunggu di sekolah sambil bermain sampai Nuha dan Fatimah pulang 09.30, lalu pulang bersama."
+   },
+   {
+    "s": "10:30",
+    "e": "10:55",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "10:55",
+    "e": "11:15",
+    "c": "ibadah",
+    "t": "Mandi & bersiap sholat Jumat",
+    "n": "Bisa disambi membaca Al-Kahfi."
+   },
+   {
+    "s": "11:15",
+    "e": "12:30",
+    "c": "ibadah",
+    "t": "Sholat Jumat",
+    "n": ""
+   },
+   {
+    "s": "12:30",
+    "e": "12:50",
+    "c": "energi",
+    "t": "Makan siang",
+    "n": "Porsi sedang."
+   },
+   {
+    "s": "12:50",
+    "e": "13:00",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah makan siang",
+    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
+   },
+   {
+    "s": "13:00",
+    "e": "13:20",
+    "c": "energi",
+    "t": "Qailulah 20 menit",
+    "n": "Pasang alarm."
+   },
+   {
+    "s": "13:25",
+    "e": "14:49",
+    "c": "kerja",
+    "t": "Kerja sesi 2",
+    "n": "Revisi atau lanjutan pekerjaan pagi."
+   },
+   {
+    "s": "14:49",
+    "e": "15:01",
+    "c": "ibadah",
+    "t": "Sholat Ashar di rumah",
+    "n": "Ashar masuk 14:49."
+   },
+   {
+    "s": "15:01",
+    "e": "15:15",
+    "c": "keluarga",
+    "t": "Siapkan anak & perlengkapan renang",
+    "n": ""
+   },
+   {
+    "s": "15:15",
+    "e": "15:45",
+    "c": "keluarga",
+    "t": "Berangkat antar les renang",
+    "n": ""
+   },
+   {
+    "s": "15:45",
+    "e": "15:55",
+    "c": "ringan",
+    "t": "Pulang ke rumah",
+    "n": "Langsung pulang, tidak ke rumah orang tua. Ganti baju olahraga dan siapkan air minum."
+   },
+   {
+    "s": "15:55",
+    "e": "16:40",
+    "c": "energi",
+    "t": "Latihan di rumah",
+    "n": "Buka pelacak Latihan Taufiq dan ikuti urutannya: pemanasan, latihan inti, pendinginan."
+   },
+   {
+    "s": "16:40",
+    "e": "16:50",
+    "c": "energi",
+    "t": "Mandi cepat & berangkat jemput",
+    "n": "Mandi singkat, ganti baju, bawa handuk dan baju bersih untuk anak-anak."
+   },
+   {
+    "s": "16:50",
+    "e": "17:39",
+    "c": "keluarga",
+    "t": "Jemput les, bantu anak bersih-bersih, pulang",
+    "n": ""
+   },
+   {
+    "s": "17:39",
+    "e": "19:15",
+    "c": "ibadah",
+    "t": "Maghrib, makan malam, Isya berjamaah",
+    "n": "Maghrib 17:39, Isya 18:54. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
+   },
+   {
+    "s": "19:15",
+    "e": "19:30",
+    "c": "ringan",
+    "t": "Peregangan setelah makan malam",
+    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
+   },
+   {
+    "s": "19:30",
+    "e": "20:15",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam",
+    "n": ""
+   },
+   {
+    "s": "20:15",
+    "e": "20:35",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "20:35",
+    "e": "21:05",
+    "c": "ringan",
+    "t": "Tilawah pribadi + rencana besok",
+    "n": "Tilawah 20–30 menit. Rencanakan blok panjang hari Sabtu: satu hasil besar."
+   },
+   {
+    "s": "21:05",
+    "e": "21:30",
+    "c": "keluarga",
+    "t": "Waktu keluarga & santai",
+    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
+   },
+   {
+    "s": "21:30",
+    "e": "21:45",
+    "c": "energi",
+    "t": "Bersiap tidur",
+    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
+   },
+   {
+    "s": "21:45",
+    "e": "04:00",
+    "c": "energi",
+    "t": "Tidur",
+    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
+   }
+  ],
+  "2026-12-12": [
+   {
+    "s": "04:00",
+    "e": "04:30",
+    "c": "ibadah",
+    "t": "Bangun & sholat Subuh",
+    "n": "Subuh masuk 03:41 (Imsak 03:26). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:01."
+   },
+   {
+    "s": "04:30",
+    "e": "05:15",
+    "c": "ringan",
+    "t": "Tilawah pribadi & siapkan setoran",
+    "n": "Tilawah dan siapkan daftar peserta."
+   },
+   {
+    "s": "05:15",
+    "e": "05:30",
+    "c": "tilawati",
+    "t": "Tilawati: setoran pagi",
+    "n": ""
+   },
+   {
+    "s": "05:30",
+    "e": "06:30",
+    "c": "deep",
+    "t": "Deep work blok 1",
+    "n": "Tidak ada Tilawati pagi. Kalau ada pendampingan ujian Tilawati (biasanya 05.30–06.00), lanjutkan deep work setelahnya."
+   },
+   {
+    "s": "06:30",
+    "e": "07:30",
+    "c": "energi",
+    "t": "Sarapan & antar sekolah (jika giliran)",
+    "n": ""
+   },
+   {
+    "s": "07:30",
+    "e": "09:15",
+    "c": "deep",
+    "t": "Deep work blok 2",
+    "n": "Lanjutkan target besar pekan ini."
+   },
+   {
+    "s": "09:15",
+    "e": "09:30",
+    "c": "keluarga",
+    "t": "Bersiap berangkat",
+    "n": "Toilet, ganti baju, panaskan mobil, siapkan bawaan."
+   },
+   {
+    "s": "09:30",
+    "e": "10:30",
+    "c": "keluarga",
+    "t": "Jemput anak pertama (pulang 10.00)",
+    "n": "Kalau dijemput ibu atau kakeknya, lanjutkan kerja sampai 10.30."
+   },
+   {
+    "s": "10:30",
+    "e": "10:45",
+    "c": "energi",
+    "t": "Jeda & minum",
+    "n": ""
+   },
+   {
+    "s": "10:45",
+    "e": "12:30",
+    "c": "keluarga",
+    "t": "Jemput dua anak (11.00) + jalan-jalan akhir pekan",
+    "n": "Jajan bersama atau jalan ke suatu tempat. Sholat Zuhur di masjid terdekat."
+   },
+   {
+    "s": "12:30",
+    "e": "12:50",
+    "c": "energi",
+    "t": "Makan siang",
+    "n": ""
+   },
+   {
+    "s": "12:50",
+    "e": "13:00",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah makan siang",
+    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
+   },
+   {
+    "s": "13:00",
+    "e": "13:20",
+    "c": "energi",
+    "t": "Qailulah 20 menit",
+    "n": ""
+   },
+   {
+    "s": "13:30",
+    "e": "13:55",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "13:55",
+    "e": "14:49",
+    "c": "kerja",
+    "t": "Kerja sesi 2 atau review pekan",
+    "n": "Rapikan file, kirim progres ke klien. Kalau ada ujian Tilawati (sekitar 14.00–15.00), sesi ini dipendekkan."
+   },
+   {
+    "s": "14:49",
+    "e": "15:01",
+    "c": "ibadah",
+    "t": "Sholat Ashar",
+    "n": "Ashar masuk 14:49."
+   },
+   {
+    "s": "15:01",
+    "e": "16:00",
+    "c": "keluarga",
+    "t": "Santai bersama keluarga, bersiap",
+    "n": ""
+   },
+   {
+    "s": "16:00",
+    "e": "17:39",
+    "c": "ibadah",
+    "t": "Kumpul & tausiah pekanan bersama teman",
+    "n": ""
+   },
+   {
+    "s": "17:39",
+    "e": "19:15",
+    "c": "ibadah",
+    "t": "Maghrib, makan malam, Isya berjamaah",
+    "n": "Maghrib 17:39, Isya 18:54. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
+   },
+   {
+    "s": "19:15",
+    "e": "19:30",
+    "c": "ringan",
+    "t": "Peregangan setelah makan malam",
+    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
+   },
+   {
+    "s": "19:30",
+    "e": "20:00",
+    "c": "ringan",
+    "t": "Tilawah pribadi + rencana besok",
+    "n": "Malam tanpa setoran: tilawah lebih panjang dan tenang."
+   },
+   {
+    "s": "20:00",
+    "e": "20:30",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "20:30",
+    "e": "21:15",
+    "c": "keluarga",
+    "t": "Waktu keluarga & santai",
+    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
+   },
+   {
+    "s": "21:15",
+    "e": "21:30",
+    "c": "energi",
+    "t": "Bersiap tidur",
+    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
+   },
+   {
+    "s": "21:30",
+    "e": "04:00",
+    "c": "energi",
+    "t": "Tidur",
+    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
+   }
+  ],
+  "2026-12-13": [
+   {
+    "s": "04:00",
+    "e": "04:30",
+    "c": "ibadah",
+    "t": "Bangun & sholat Subuh",
+    "n": "Subuh masuk 03:41 (Imsak 03:26). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:02."
+   },
+   {
+    "s": "04:30",
+    "e": "05:15",
+    "c": "energi",
+    "t": "Joging pagi setelah Subuh",
+    "n": "Kebiasaan Ahad pagi, apa pun jadwal Ahad lainnya. Pelan dan konsisten, bukan cepat."
+   },
+   {
+    "s": "05:15",
+    "e": "05:40",
+    "c": "ringan",
+    "t": "Tilawah pribadi",
+    "n": "Tanpa setoran pagi hari ini."
+   },
+   {
+    "s": "05:40",
+    "e": "06:00",
+    "c": "energi",
+    "t": "Sarapan ringan & siap-siap",
+    "n": "Minum air, sarapan ringan, lalu siapkan anak untuk les renang."
+   },
+   {
+    "s": "06:00",
+    "e": "06:15",
+    "c": "keluarga",
+    "t": "Siapkan anak untuk les renang",
+    "n": ""
+   },
+   {
+    "s": "06:15",
+    "e": "06:30",
+    "c": "keluarga",
+    "t": "Berangkat les renang",
+    "n": ""
+   },
+   {
+    "s": "06:30",
+    "e": "07:15",
+    "c": "ringan",
+    "t": "Menunggu les renang: baca atau istirahat",
+    "n": "Kalau Ahad dipakai untuk workout, kerjakan di sini (antara les renang sebelum menjemput) dan catat di pelacak Latihan. Kalau tidak, cukup tilawah atau istirahat."
+   },
+   {
+    "s": "07:15",
+    "e": "07:40",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "07:40",
+    "e": "08:00",
+    "c": "ringan",
+    "t": "Tilawah & rencana pekan",
+    "n": "Tulis 3 hasil utama untuk pekan depan."
+   },
+   {
+    "s": "08:00",
+    "e": "08:45",
+    "c": "keluarga",
+    "t": "Jemput, bantu bersih-bersih, santai di rumah kakek-nenek",
+    "n": ""
+   },
+   {
+    "s": "08:45",
+    "e": "11:24",
+    "c": "keluarga",
+    "t": "Bersih-bersih rumah atau jalan-jalan keluarga",
+    "n": "Hari tanpa deep work. Istirahat juga hak diri."
+   },
+   {
+    "s": "11:24",
+    "e": "11:39",
+    "c": "ibadah",
+    "t": "Sholat Zuhur",
+    "n": ""
+   },
+   {
+    "s": "11:39",
+    "e": "12:45",
+    "c": "energi",
+    "t": "Makan siang",
+    "n": ""
+   },
+   {
+    "s": "12:45",
+    "e": "13:00",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah makan siang",
+    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
+   },
+   {
+    "s": "13:00",
+    "e": "13:30",
+    "c": "energi",
+    "t": "Qailulah",
+    "n": "Boleh sedikit lebih panjang di hari libur."
+   },
+   {
+    "s": "13:30",
+    "e": "14:50",
+    "c": "keluarga",
+    "t": "Waktu bebas: istirahat atau keluarga",
+    "n": ""
+   },
+   {
+    "s": "14:50",
+    "e": "15:02",
+    "c": "ibadah",
+    "t": "Sholat Ashar",
+    "n": "Ashar masuk 14:50."
+   },
+   {
+    "s": "15:02",
+    "e": "17:40",
+    "c": "keluarga",
+    "t": "Waktu sore bersama keluarga",
+    "n": ""
+   },
+   {
+    "s": "17:40",
+    "e": "19:15",
+    "c": "ibadah",
+    "t": "Maghrib, makan malam, Isya berjamaah",
+    "n": "Maghrib 17:40, Isya 18:55. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
+   },
+   {
+    "s": "19:15",
+    "e": "19:30",
+    "c": "ringan",
+    "t": "Peregangan setelah makan malam",
+    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
+   },
+   {
+    "s": "19:30",
+    "e": "20:00",
+    "c": "ringan",
+    "t": "Tilawah pribadi + rencana besok",
+    "n": "Tulis 3 hasil utama untuk pekan depan, dan satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "20:30",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "20:30",
+    "e": "21:00",
+    "c": "keluarga",
+    "t": "Waktu keluarga & santai",
+    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
+   },
+   {
+    "s": "21:00",
+    "e": "21:30",
+    "c": "energi",
+    "t": "Siapkan sahur & alarm",
+    "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:00. Besok puasa sunnah."
+   },
+   {
+    "s": "21:30",
+    "e": "21:45",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam",
+    "n": ""
+   },
+   {
+    "s": "21:45",
+    "e": "03:00",
+    "c": "energi",
+    "t": "Tidur",
+    "n": "Bangun 03:00 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok."
+   }
+  ],
+  "2026-12-14": [
+   {
+    "s": "03:00",
+    "e": "03:27",
+    "c": "energi",
+    "t": "Sahur",
+    "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:27."
+   },
+   {
+    "s": "03:27",
+    "e": "03:42",
+    "c": "ibadah",
+    "t": "Imsak: berhenti makan & minum",
+    "n": "Imsak 03:27. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:42, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah."
+   },
+   {
+    "s": "03:42",
+    "e": "04:07",
+    "c": "ibadah",
+    "t": "Sholat Subuh",
+    "n": "Subuh masuk 03:42. Puasa sunnah dimulai."
+   },
+   {
+    "s": "04:07",
+    "e": "04:45",
+    "c": "ringan",
+    "t": "Tilawah pribadi & dzikir pagi",
+    "n": "Tenang dan pelan. Hemat tenaga untuk hari puasa."
+   },
+   {
+    "s": "04:45",
+    "e": "05:45",
+    "c": "energi",
+    "t": "Tidur singkat (opsional)",
+    "n": "Bangun sahur lebih awal, jadi tidur lagi sebentar membantu. Pasang alarm 05.45."
+   },
+   {
+    "s": "05:45",
+    "e": "06:30",
+    "c": "energi",
+    "t": "Mandi, bersiap & cek pesan singkat",
+    "n": "Tanpa sarapan hari ini (puasa). Cek pesan maksimal 10 menit."
+   },
+   {
+    "s": "06:30",
+    "e": "07:30",
+    "c": "keluarga",
+    "t": "Antar sekolah (jika giliran)",
+    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+   },
+   {
+    "s": "07:30",
+    "e": "09:00",
+    "c": "deep",
+    "t": "Deep work",
+    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+   },
+   {
+    "s": "09:00",
+    "e": "09:10",
+    "c": "energi",
+    "t": "Jeda segar anti-kantuk",
+    "n": "Berdiri, wudhu atau cuci muka dengan air dingin, dekat jendela atau di luar 3 menit. Tanpa minum karena puasa."
+   },
+   {
+    "s": "09:10",
+    "e": "09:40",
+    "c": "deep",
+    "t": "Deep work, sesi 2",
+    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+   },
+   {
+    "s": "09:40",
+    "e": "10:25",
+    "c": "keluarga",
+    "t": "Berangkat, jemput Faruq (pulang 10.00, jika giliran)",
+    "n": "Kalau bukan giliran Anda, lanjutkan deep work sampai 10.25."
+   },
+   {
+    "s": "10:25",
+    "e": "11:15",
+    "c": "keluarga",
+    "t": "Berangkat, jemput Nuha & Fatimah (pulang 11.00)",
+    "n": "Berangkat paling lambat 10.30."
+   },
+   {
+    "s": "11:15",
+    "e": "11:24",
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00. Dzuhur dan Inggris sesi 1 ada di blok ini."
+   },
+   {
+    "s": "11:24",
+    "e": "11:34",
+    "c": "ibadah",
+    "t": "Sholat Dzuhur",
+    "n": "Dzuhur masuk 11:24, boleh sampai Ashar 14:50."
+   },
+   {
+    "s": "11:34",
+    "e": "11:35",
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00. Dzuhur dan Inggris sesi 1 ada di blok ini."
+   },
+   {
+    "s": "11:35",
+    "e": "12:00",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "12:00",
+    "e": "12:45",
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00. Dzuhur dan Inggris sesi 1 ada di blok ini."
+   },
+   {
+    "s": "12:45",
+    "e": "13:00",
+    "c": "energi",
+    "t": "Istirahat tenang & wudhu (tanpa makan)",
+    "n": "Waktu makan siang digantikan istirahat. Duduk tenang, jauhi layar dan bau makanan."
+   },
+   {
+    "s": "13:00",
+    "e": "13:30",
+    "c": "energi",
+    "t": "Qailulah 30 menit (puasa)",
+    "n": "Pasang alarm. Tidur siang membantu menjaga tenaga di hari puasa."
+   },
+   {
+    "s": "13:30",
+    "e": "14:50",
+    "c": "kerja",
+    "t": "Kerja sesi 2",
+    "n": "Revisi, lanjutan pekerjaan pagi, riset."
+   },
+   {
+    "s": "14:50",
+    "e": "15:02",
+    "c": "ibadah",
+    "t": "Sholat Ashar",
+    "n": "Ashar masuk 14:50."
+   },
+   {
+    "s": "15:02",
+    "e": "17:40",
+    "c": "keluarga",
+    "t": "Waktu bersama anak",
+    "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda."
+   },
+   {
+    "s": "17:40",
+    "e": "18:05",
+    "c": "ibadah",
+    "t": "Berbuka (kurma + air), sholat Maghrib",
+    "n": "Maghrib masuk 17:40. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar."
+   },
+   {
+    "s": "18:05",
+    "e": "19:15",
+    "c": "ibadah",
+    "t": "Makan malam & Isya berjamaah",
+    "n": "Isya masuk 18:56. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap."
+   },
+   {
+    "s": "19:15",
+    "e": "19:30",
+    "c": "ringan",
+    "t": "Peregangan setelah makan malam",
+    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
+   },
+   {
+    "s": "19:30",
+    "e": "19:45",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam, sesi 1",
+    "n": ""
+   },
+   {
+    "s": "19:45",
+    "e": "20:15",
+    "c": "keluarga",
+    "t": "Waktu keluarga & santai",
+    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
+   },
+   {
+    "s": "20:15",
+    "e": "20:45",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "20:45",
+    "e": "21:15",
+    "c": "ringan",
+    "t": "Tilawah pribadi + rencana besok",
+    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "21:15",
+    "e": "21:30",
+    "c": "energi",
+    "t": "Bersiap tidur",
+    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
+   },
+   {
+    "s": "21:30",
+    "e": "22:00",
+    "c": "tilawati",
+    "t": "Tilawati: setoran malam, sesi 2",
+    "n": ""
+   },
+   {
+    "s": "22:00",
+    "e": "04:00",
+    "c": "energi",
+    "t": "Tidur",
+    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
+   }
+  ],
+  "2026-12-15": [
+   {
+    "s": "04:00",
+    "e": "04:30",
+    "c": "ibadah",
+    "t": "Bangun & sholat Subuh",
+    "n": "Subuh masuk 03:42 (Imsak 03:27). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:03."
+   },
+   {
+    "s": "04:30",
+    "e": "05:00",
+    "c": "ringan",
+    "t": "Tilawah pribadi & dzikir pagi",
+    "n": "Tanpa setoran pagi hari ini, jadi tilawah dilakukan untuk diri sendiri."
+   },
+   {
+    "s": "05:00",
+    "e": "06:00",
+    "c": "deep",
+    "t": "Deep work pagi (awal)",
+    "n": "Blok tambahan karena Tilawati pagi hanya Rabu, Kamis, dan Sabtu. HP senyap. Kalau masih mengantuk, kerjakan yang ringan dulu: outline atau riset."
+   },
+   {
+    "s": "06:00",
+    "e": "06:20",
+    "c": "energi",
+    "t": "Sarapan + cek pesan singkat",
+    "n": "Sarapan berprotein, lihat Panduan: Menu. Cek pesan maksimal 5 menit."
+   },
+   {
+    "s": "06:20",
+    "e": "06:30",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah sarapan",
+    "n": "Jalan ringan dan peregangan bahu serta leher. Tidak perlu berkeringat."
+   },
+   {
+    "s": "06:30",
+    "e": "07:30",
+    "c": "keluarga",
+    "t": "Antar sekolah (jika giliran)",
+    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+   },
+   {
+    "s": "07:30",
+    "e": "09:40",
+    "c": "deep",
+    "t": "Deep work",
+    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+   },
+   {
+    "s": "09:40",
+    "e": "10:25",
+    "c": "keluarga",
+    "t": "Berangkat, jemput Faruq (pulang 10.00, jika giliran)",
+    "n": "Kalau bukan giliran Anda, lanjutkan deep work sampai 10.25."
+   },
+   {
+    "s": "10:25",
+    "e": "11:00",
+    "c": "keluarga",
+    "t": "Berangkat, antar adik therapy",
+    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek."
+   },
+   {
+    "s": "11:00",
+    "e": "11:40",
+    "c": "keluarga",
+    "t": "Antar Nuha & Fatimah pulang dari tempat terapi",
+    "n": "Kakek membawa Nuha dan Fatimah ke tempat terapi sekitar 11.00. Antar mereka pulang, lalu kembali ke tempat terapi sekitar 11.40."
+   },
+   {
+    "s": "11:40",
+    "e": "11:50",
+    "c": "ibadah",
+    "t": "Sholat Dzuhur",
+    "n": "Dzuhur masuk 11:25, boleh sampai Ashar 14:51."
+   },
+   {
+    "s": "11:50",
+    "e": "12:00",
+    "c": "ringan",
+    "t": "Menunggu adik therapy",
+    "n": "Waktu tunggu singkat: balas pesan atau istirahat."
+   },
+   {
+    "s": "12:00",
+    "e": "12:45",
+    "c": "keluarga",
+    "t": "Pulang dari therapy",
+    "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
+   },
+   {
+    "s": "12:45",
+    "e": "13:05",
+    "c": "energi",
+    "t": "Makan siang",
+    "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya."
+   },
+   {
+    "s": "13:05",
+    "e": "13:15",
+    "c": "energi",
+    "t": "Jalan & peregangan setelah makan siang",
+    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
+   },
+   {
+    "s": "13:15",
+    "e": "13:35",
+    "c": "energi",
+    "t": "Qailulah 20 menit",
+    "n": "Pasang alarm. Jangan lebih dari 30 menit."
+   },
+   {
+    "s": "13:35",
+    "e": "14:00",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "14:00",
     "e": "14:51",
     "c": "kerja",
     "t": "Kerja sesi 2",
@@ -8564,38 +9985,31 @@
    },
    {
     "s": "09:10",
-    "e": "10:00",
+    "e": "09:40",
     "c": "deep",
     "t": "Deep work, sesi 2",
     "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
    },
    {
-    "s": "10:00",
-    "e": "10:10",
-    "c": "energi",
-    "t": "Peregangan ringan",
-    "n": "Latihan nanti sore sambil menunggu les renang. Sekarang cukup peregangan."
-   },
-   {
-    "s": "10:10",
+    "s": "09:40",
     "e": "10:25",
     "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
+    "t": "Berangkat, jemput Faruq (pulang 10.00, jika giliran)",
+    "n": "Kalau bukan giliran Anda, lanjutkan deep work sampai 10.25."
    },
    {
     "s": "10:25",
     "e": "11:15",
     "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
+    "t": "Berangkat, jemput Nuha & Fatimah (pulang 11.00)",
     "n": "Berangkat paling lambat 10.30."
    },
    {
     "s": "11:15",
     "e": "11:25",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00. Dzuhur dan Inggris sesi 1 ada di blok ini."
    },
    {
     "s": "11:25",
@@ -8613,17 +10027,10 @@
    },
    {
     "s": "12:00",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
     "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
+    "c": "kerja",
+    "t": "Kerja ringan setelah menjemput",
+    "n": "Nuha dan Fatimah pulang bersama jam 11.00. Dzuhur dan Inggris sesi 1 ada di blok ini."
    },
    {
     "s": "12:45",
@@ -8846,24 +10253,17 @@
    },
    {
     "s": "09:10",
-    "e": "10:00",
+    "e": "09:40",
     "c": "deep",
     "t": "Deep work, sesi 2",
     "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
    },
    {
-    "s": "10:00",
-    "e": "10:10",
-    "c": "energi",
-    "t": "Peregangan ringan",
-    "n": "Hanya peregangan dan jalan. Tidak ada latihan."
-   },
-   {
-    "s": "10:10",
+    "s": "09:40",
     "e": "10:25",
     "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil. Bawa laptop, charger, dan perlengkapan adik."
+    "t": "Berangkat, jemput Faruq (pulang 10.00, jika giliran)",
+    "n": "Kalau bukan giliran Anda, lanjutkan deep work sampai 10.25."
    },
    {
     "s": "10:25",
@@ -8874,30 +10274,30 @@
    },
    {
     "s": "11:00",
-    "e": "11:26",
-    "c": "deep",
-    "t": "Menunggu adik therapy: deep work atau kerja ringan",
-    "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja."
+    "e": "11:40",
+    "c": "keluarga",
+    "t": "Antar Nuha & Fatimah pulang dari tempat terapi",
+    "n": "Kakek membawa Nuha dan Fatimah ke tempat terapi sekitar 11.00. Antar mereka pulang, lalu kembali ke tempat terapi sekitar 11.40."
    },
    {
-    "s": "11:26",
-    "e": "11:36",
+    "s": "11:40",
+    "e": "11:50",
     "c": "ibadah",
     "t": "Sholat Dzuhur",
     "n": "Dzuhur masuk 11:26, boleh sampai Ashar 14:52."
    },
    {
-    "s": "11:36",
-    "e": "12:01",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
+    "s": "11:50",
+    "e": "12:00",
+    "c": "ringan",
+    "t": "Menunggu adik therapy",
+    "n": "Waktu tunggu singkat: balas pesan atau istirahat."
    },
    {
-    "s": "12:01",
+    "s": "12:00",
     "e": "12:45",
     "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+    "t": "Pulang dari therapy",
     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
    },
    {
@@ -8916,6 +10316,13 @@
    },
    {
     "s": "13:30",
+    "e": "13:55",
+    "c": "belajar",
+    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
+    "n": ""
+   },
+   {
+    "s": "13:55",
     "e": "14:52",
     "c": "kerja",
     "t": "Kerja sesi 2",
@@ -9256,30 +10663,16 @@
    },
    {
     "s": "09:15",
-    "e": "09:30",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, ganti baju, panaskan mobil, siapkan bawaan."
-   },
-   {
-    "s": "09:30",
-    "e": "10:30",
-    "c": "keluarga",
-    "t": "Jemput anak pertama (pulang 10.00)",
-    "n": "Kalau dijemput ibu atau kakeknya, lanjutkan kerja sampai 10.30."
-   },
-   {
-    "s": "10:30",
     "e": "10:45",
-    "c": "energi",
-    "t": "Jeda & minum",
-    "n": ""
+    "c": "deep",
+    "t": "Deep work blok 3 (libur sekolah)",
+    "n": "Tidak ada jemput sekolah."
    },
    {
     "s": "10:45",
     "e": "12:30",
     "c": "keluarga",
-    "t": "Jemput dua anak (11.00) + jalan-jalan akhir pekan",
+    "t": "Jalan-jalan keluarga akhir pekan",
     "n": "Jajan bersama atau jalan ke suatu tempat. Sholat Zuhur di masjid terdekat."
    },
    {
@@ -9618,9 +11011,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -9652,24 +11045,10 @@
    },
    {
     "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
-   },
-   {
-    "s": "10:25",
-    "e": "11:15",
-    "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
-    "n": "Berangkat paling lambat 10.30."
-   },
-   {
-    "s": "11:15",
     "e": "11:28",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "11:28",
@@ -9687,17 +11066,10 @@
    },
    {
     "s": "12:03",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
     "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "12:45",
@@ -9844,9 +11216,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -9901,7 +11273,7 @@
     "s": "12:03",
     "e": "12:45",
     "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+    "t": "Pulang dari therapy",
     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
    },
    {
@@ -10042,9 +11414,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -10076,24 +11448,10 @@
    },
    {
     "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
-   },
-   {
-    "s": "10:25",
-    "e": "11:15",
-    "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
-    "n": "Berangkat paling lambat 10.30."
-   },
-   {
-    "s": "11:15",
     "e": "11:29",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "11:29",
@@ -10111,17 +11469,10 @@
    },
    {
     "s": "12:04",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
     "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "12:45",
@@ -10324,9 +11675,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -10395,7 +11746,7 @@
     "s": "12:04",
     "e": "12:45",
     "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+    "t": "Pulang dari therapy",
     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
    },
    {
@@ -10529,9 +11880,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -10542,17 +11893,10 @@
    },
    {
     "s": "08:45",
-    "e": "09:00",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka, ganti baju, panaskan mobil, siapkan bawaan."
-   },
-   {
-    "s": "09:00",
     "e": "10:30",
-    "c": "keluarga",
-    "t": "Jemput Nuha, Fatimah & Faruq (pulang 09.30 & 10.00)",
-    "n": "Paling lambat berangkat 09.10. Satu perjalanan: Faruq menunggu di sekolah sambil bermain sampai Nuha dan Fatimah pulang 09.30, lalu pulang bersama."
+    "c": "kerja",
+    "t": "Kerja (libur sekolah)",
+    "n": "Tidak ada jemput sekolah pagi ini."
    },
    {
     "s": "10:30",
@@ -10754,30 +12098,16 @@
    },
    {
     "s": "09:15",
-    "e": "09:30",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, ganti baju, panaskan mobil, siapkan bawaan."
-   },
-   {
-    "s": "09:30",
-    "e": "10:30",
-    "c": "keluarga",
-    "t": "Jemput anak pertama (pulang 10.00)",
-    "n": "Kalau dijemput ibu atau kakeknya, lanjutkan kerja sampai 10.30."
-   },
-   {
-    "s": "10:30",
     "e": "10:45",
-    "c": "energi",
-    "t": "Jeda & minum",
-    "n": ""
+    "c": "deep",
+    "t": "Deep work blok 3 (libur sekolah)",
+    "n": "Tidak ada jemput sekolah."
    },
    {
     "s": "10:45",
     "e": "12:30",
     "c": "keluarga",
-    "t": "Jemput dua anak (11.00) + jalan-jalan akhir pekan",
+    "t": "Jalan-jalan keluarga akhir pekan",
     "n": "Jajan bersama atau jalan ke suatu tempat. Sholat Zuhur di masjid terdekat."
    },
    {
@@ -11116,9 +12446,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -11150,24 +12480,10 @@
    },
    {
     "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
-   },
-   {
-    "s": "10:25",
-    "e": "11:15",
-    "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
-    "n": "Berangkat paling lambat 10.30."
-   },
-   {
-    "s": "11:15",
     "e": "11:31",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "11:31",
@@ -11185,17 +12501,10 @@
    },
    {
     "s": "12:06",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
     "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "12:45",
@@ -11342,9 +12651,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -11399,7 +12708,7 @@
     "s": "12:06",
     "e": "12:45",
     "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+    "t": "Pulang dari therapy",
     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
    },
    {
@@ -11540,9 +12849,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -11574,24 +12883,10 @@
    },
    {
     "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
-   },
-   {
-    "s": "10:25",
-    "e": "11:15",
-    "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
-    "n": "Berangkat paling lambat 10.30."
-   },
-   {
-    "s": "11:15",
     "e": "11:32",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "11:32",
@@ -11609,17 +12904,10 @@
    },
    {
     "s": "12:07",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
     "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
+    "c": "kerja",
+    "t": "Kerja & waktu bersama anak (libur sekolah)",
+    "n": "Tidak ada jemput sekolah. Kerja ringan atau main bersama anak."
    },
    {
     "s": "12:45",
@@ -11822,9 +13110,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -11893,7 +13181,7 @@
     "s": "12:07",
     "e": "12:45",
     "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
+    "t": "Pulang dari therapy",
     "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
    },
    {
@@ -12027,9 +13315,9 @@
    {
     "s": "06:30",
     "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
+    "c": "deep",
+    "t": "Deep work awal (libur sekolah)",
+    "n": "Libur akhir semester: tidak ada antar sekolah, jadi blok pagi mulai lebih awal."
    },
    {
     "s": "07:30",
@@ -12040,17 +13328,10 @@
    },
    {
     "s": "08:45",
-    "e": "09:00",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka, ganti baju, panaskan mobil, siapkan bawaan."
-   },
-   {
-    "s": "09:00",
     "e": "10:30",
-    "c": "keluarga",
-    "t": "Jemput Nuha, Fatimah & Faruq (pulang 09.30 & 10.00)",
-    "n": "Paling lambat berangkat 09.10. Satu perjalanan: Faruq menunggu di sekolah sambil bermain sampai Nuha dan Fatimah pulang 09.30, lalu pulang bersama."
+    "c": "kerja",
+    "t": "Kerja (libur sekolah)",
+    "n": "Tidak ada jemput sekolah pagi ini."
    },
    {
     "s": "10:30",
@@ -12252,30 +13533,16 @@
    },
    {
     "s": "09:15",
-    "e": "09:30",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, ganti baju, panaskan mobil, siapkan bawaan."
-   },
-   {
-    "s": "09:30",
-    "e": "10:30",
-    "c": "keluarga",
-    "t": "Jemput anak pertama (pulang 10.00)",
-    "n": "Kalau dijemput ibu atau kakeknya, lanjutkan kerja sampai 10.30."
-   },
-   {
-    "s": "10:30",
     "e": "10:45",
-    "c": "energi",
-    "t": "Jeda & minum",
-    "n": ""
+    "c": "deep",
+    "t": "Deep work blok 3 (libur sekolah)",
+    "n": "Tidak ada jemput sekolah."
    },
    {
     "s": "10:45",
     "e": "12:30",
     "c": "keluarga",
-    "t": "Jemput dua anak (11.00) + jalan-jalan akhir pekan",
+    "t": "Jalan-jalan keluarga akhir pekan",
     "n": "Jajan bersama atau jalan ke suatu tempat. Sholat Zuhur di masjid terdekat."
    },
    {
@@ -12743,1504 +14010,6 @@
     "c": "ibadah",
     "t": "Makan malam & Isya berjamaah",
     "n": "Isya masuk 19:05. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap."
-   },
-   {
-    "s": "19:15",
-    "e": "19:30",
-    "c": "ringan",
-    "t": "Peregangan setelah makan malam",
-    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
-   },
-   {
-    "s": "19:30",
-    "e": "19:45",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam, sesi 1",
-    "n": ""
-   },
-   {
-    "s": "19:45",
-    "e": "20:15",
-    "c": "keluarga",
-    "t": "Waktu keluarga & santai",
-    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "20:45",
-    "e": "21:15",
-    "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
-   },
-   {
-    "s": "21:15",
-    "e": "21:30",
-    "c": "energi",
-    "t": "Bersiap tidur",
-    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
-   },
-   {
-    "s": "21:30",
-    "e": "22:00",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "22:00",
-    "e": "04:00",
-    "c": "energi",
-    "t": "Tidur",
-    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
-   }
-  ],
-  "2027-01-05": [
-   {
-    "s": "04:00",
-    "e": "04:30",
-    "c": "ibadah",
-    "t": "Bangun & sholat Subuh",
-    "n": "Subuh masuk 03:53 (Imsak 03:38). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:13."
-   },
-   {
-    "s": "04:30",
-    "e": "05:00",
-    "c": "ringan",
-    "t": "Tilawah pribadi & dzikir pagi",
-    "n": "Tanpa setoran pagi hari ini, jadi tilawah dilakukan untuk diri sendiri."
-   },
-   {
-    "s": "05:00",
-    "e": "06:00",
-    "c": "deep",
-    "t": "Deep work pagi (awal)",
-    "n": "Blok tambahan karena Tilawati pagi hanya Rabu, Kamis, dan Sabtu. HP senyap. Kalau masih mengantuk, kerjakan yang ringan dulu: outline atau riset."
-   },
-   {
-    "s": "06:00",
-    "e": "06:20",
-    "c": "energi",
-    "t": "Sarapan + cek pesan singkat",
-    "n": "Sarapan berprotein, lihat Panduan: Menu. Cek pesan maksimal 5 menit."
-   },
-   {
-    "s": "06:20",
-    "e": "06:30",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah sarapan",
-    "n": "Jalan ringan dan peregangan bahu serta leher. Tidak perlu berkeringat."
-   },
-   {
-    "s": "06:30",
-    "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
-   },
-   {
-    "s": "07:30",
-    "e": "10:00",
-    "c": "deep",
-    "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
-   },
-   {
-    "s": "10:00",
-    "e": "10:10",
-    "c": "energi",
-    "t": "Peregangan ringan",
-    "n": "Hanya peregangan dan jalan. Tidak ada latihan."
-   },
-   {
-    "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil. Bawa laptop, charger, dan perlengkapan adik."
-   },
-   {
-    "s": "10:25",
-    "e": "11:00",
-    "c": "keluarga",
-    "t": "Berangkat, antar adik therapy",
-    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek."
-   },
-   {
-    "s": "11:00",
-    "e": "11:35",
-    "c": "deep",
-    "t": "Menunggu adik therapy: deep work atau kerja ringan",
-    "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja."
-   },
-   {
-    "s": "11:35",
-    "e": "11:45",
-    "c": "ibadah",
-    "t": "Sholat Dzuhur",
-    "n": "Dzuhur masuk 11:35, boleh sampai Ashar 15:00."
-   },
-   {
-    "s": "11:45",
-    "e": "12:10",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
-   },
-   {
-    "s": "12:10",
-    "e": "12:45",
-    "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
-    "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
-   },
-   {
-    "s": "12:45",
-    "e": "13:05",
-    "c": "energi",
-    "t": "Makan siang",
-    "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya."
-   },
-   {
-    "s": "13:05",
-    "e": "13:15",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah makan siang",
-    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
-   },
-   {
-    "s": "13:15",
-    "e": "13:35",
-    "c": "energi",
-    "t": "Qailulah 20 menit",
-    "n": "Pasang alarm. Jangan lebih dari 30 menit."
-   },
-   {
-    "s": "13:40",
-    "e": "15:00",
-    "c": "kerja",
-    "t": "Kerja sesi 2",
-    "n": "Revisi, lanjutan pekerjaan pagi, riset."
-   },
-   {
-    "s": "15:00",
-    "e": "15:12",
-    "c": "ibadah",
-    "t": "Sholat Ashar",
-    "n": "Ashar masuk 15:00."
-   },
-   {
-    "s": "15:12",
-    "e": "17:50",
-    "c": "keluarga",
-    "t": "Waktu bersama anak",
-    "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda."
-   },
-   {
-    "s": "17:50",
-    "e": "19:15",
-    "c": "ibadah",
-    "t": "Maghrib, makan malam, Isya berjamaah",
-    "n": "Maghrib 17:50, Isya 19:06. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
-   },
-   {
-    "s": "19:15",
-    "e": "19:30",
-    "c": "ringan",
-    "t": "Peregangan setelah makan malam",
-    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
-   },
-   {
-    "s": "19:30",
-    "e": "20:00",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam",
-    "n": ""
-   },
-   {
-    "s": "20:00",
-    "e": "20:30",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "20:30",
-    "e": "21:00",
-    "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
-   },
-   {
-    "s": "21:00",
-    "e": "21:30",
-    "c": "keluarga",
-    "t": "Waktu keluarga & santai",
-    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
-   },
-   {
-    "s": "21:30",
-    "e": "21:45",
-    "c": "energi",
-    "t": "Bersiap tidur",
-    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
-   },
-   {
-    "s": "21:45",
-    "e": "04:00",
-    "c": "energi",
-    "t": "Tidur",
-    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
-   }
-  ],
-  "2027-01-06": [
-   {
-    "s": "04:00",
-    "e": "04:30",
-    "c": "ibadah",
-    "t": "Bangun & sholat Subuh",
-    "n": "Subuh masuk 03:54 (Imsak 03:39). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:14."
-   },
-   {
-    "s": "04:30",
-    "e": "05:15",
-    "c": "ringan",
-    "t": "Tilawah pribadi & siapkan setoran",
-    "n": "Tilawah dan siapkan daftar peserta."
-   },
-   {
-    "s": "05:15",
-    "e": "06:00",
-    "c": "tilawati",
-    "t": "Tilawati: setoran pagi",
-    "n": ""
-   },
-   {
-    "s": "06:00",
-    "e": "06:20",
-    "c": "energi",
-    "t": "Sarapan + cek pesan singkat",
-    "n": "Sarapan berprotein, lihat Panduan: Menu. Cek pesan maksimal 5 menit."
-   },
-   {
-    "s": "06:20",
-    "e": "06:30",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah sarapan",
-    "n": "Jalan ringan dan peregangan bahu serta leher. Tidak perlu berkeringat."
-   },
-   {
-    "s": "06:30",
-    "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
-   },
-   {
-    "s": "07:30",
-    "e": "09:00",
-    "c": "deep",
-    "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
-   },
-   {
-    "s": "09:00",
-    "e": "09:10",
-    "c": "energi",
-    "t": "Jeda segar anti-kantuk",
-    "n": "Berdiri, minum 1 gelas air, cuci muka atau wudhu, jalan 3 menit di tempat terang."
-   },
-   {
-    "s": "09:10",
-    "e": "10:00",
-    "c": "deep",
-    "t": "Deep work, sesi 2",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
-   },
-   {
-    "s": "10:00",
-    "e": "10:10",
-    "c": "energi",
-    "t": "Peregangan ringan",
-    "n": "Latihan nanti sore sambil menunggu les renang. Sekarang cukup peregangan."
-   },
-   {
-    "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
-   },
-   {
-    "s": "10:25",
-    "e": "11:15",
-    "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
-    "n": "Berangkat paling lambat 10.30."
-   },
-   {
-    "s": "11:15",
-    "e": "11:35",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "11:35",
-    "e": "11:45",
-    "c": "ibadah",
-    "t": "Sholat Dzuhur",
-    "n": "Dzuhur masuk 11:35, boleh sampai Ashar 15:01."
-   },
-   {
-    "s": "11:45",
-    "e": "12:10",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
-   },
-   {
-    "s": "12:10",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
-    "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
-   },
-   {
-    "s": "12:45",
-    "e": "13:05",
-    "c": "energi",
-    "t": "Makan siang",
-    "n": "Porsi sedang, kurangi nasi supaya tidak mengantuk di sesi kerja berikutnya."
-   },
-   {
-    "s": "13:05",
-    "e": "13:15",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah makan siang",
-    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
-   },
-   {
-    "s": "13:15",
-    "e": "13:35",
-    "c": "energi",
-    "t": "Qailulah 20 menit",
-    "n": "Pasang alarm. Jangan lebih dari 30 menit."
-   },
-   {
-    "s": "13:40",
-    "e": "15:01",
-    "c": "kerja",
-    "t": "Kerja sesi 2 (lebih pendek)",
-    "n": "Revisi atau lanjutan pekerjaan pagi."
-   },
-   {
-    "s": "15:01",
-    "e": "15:10",
-    "c": "ibadah",
-    "t": "Sholat Ashar di rumah",
-    "n": "Ashar masuk 15:01."
-   },
-   {
-    "s": "15:10",
-    "e": "15:15",
-    "c": "keluarga",
-    "t": "Siapkan anak & perlengkapan renang",
-    "n": ""
-   },
-   {
-    "s": "15:15",
-    "e": "15:45",
-    "c": "keluarga",
-    "t": "Berangkat antar les renang",
-    "n": ""
-   },
-   {
-    "s": "15:45",
-    "e": "15:55",
-    "c": "ringan",
-    "t": "Pulang ke rumah",
-    "n": "Langsung pulang, tidak ke rumah orang tua. Ganti baju olahraga dan siapkan air minum."
-   },
-   {
-    "s": "15:55",
-    "e": "16:40",
-    "c": "energi",
-    "t": "Latihan di rumah",
-    "n": "Buka pelacak Latihan Taufiq dan ikuti urutannya: pemanasan, latihan inti, pendinginan."
-   },
-   {
-    "s": "16:40",
-    "e": "16:50",
-    "c": "energi",
-    "t": "Mandi cepat & berangkat jemput",
-    "n": "Mandi singkat, ganti baju, bawa handuk dan baju bersih untuk anak-anak."
-   },
-   {
-    "s": "16:50",
-    "e": "17:51",
-    "c": "keluarga",
-    "t": "Jemput les, bantu anak bersih-bersih, pulang",
-    "n": ""
-   },
-   {
-    "s": "17:51",
-    "e": "19:15",
-    "c": "ibadah",
-    "t": "Maghrib, makan malam, Isya berjamaah",
-    "n": "Maghrib 17:51, Isya 19:06. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
-   },
-   {
-    "s": "19:15",
-    "e": "19:30",
-    "c": "ringan",
-    "t": "Peregangan setelah makan malam",
-    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
-   },
-   {
-    "s": "19:30",
-    "e": "20:00",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam",
-    "n": ""
-   },
-   {
-    "s": "20:00",
-    "e": "20:30",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "20:30",
-    "e": "21:00",
-    "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
-   },
-   {
-    "s": "21:00",
-    "e": "21:15",
-    "c": "keluarga",
-    "t": "Waktu keluarga & santai",
-    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
-   },
-   {
-    "s": "21:15",
-    "e": "21:30",
-    "c": "energi",
-    "t": "Siapkan sahur & alarm",
-    "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:10. Besok puasa sunnah."
-   },
-   {
-    "s": "21:30",
-    "e": "21:45",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "21:45",
-    "e": "03:10",
-    "c": "energi",
-    "t": "Tidur",
-    "n": "Bangun 03:10 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok."
-   }
-  ],
-  "2027-01-07": [
-   {
-    "s": "03:10",
-    "e": "03:39",
-    "c": "energi",
-    "t": "Sahur",
-    "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:39."
-   },
-   {
-    "s": "03:39",
-    "e": "03:54",
-    "c": "ibadah",
-    "t": "Imsak: berhenti makan & minum",
-    "n": "Imsak 03:39. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:54, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah."
-   },
-   {
-    "s": "03:54",
-    "e": "04:19",
-    "c": "ibadah",
-    "t": "Sholat Subuh",
-    "n": "Subuh masuk 03:54. Puasa sunnah dimulai."
-   },
-   {
-    "s": "04:19",
-    "e": "04:45",
-    "c": "ringan",
-    "t": "Tilawah pribadi & dzikir pagi",
-    "n": "Tenang dan pelan. Hemat tenaga untuk hari puasa."
-   },
-   {
-    "s": "04:45",
-    "e": "05:05",
-    "c": "energi",
-    "t": "Tidur singkat (opsional)",
-    "n": "Pasang alarm 05.05."
-   },
-   {
-    "s": "05:05",
-    "e": "05:15",
-    "c": "ringan",
-    "t": "Wudhu & siapkan setoran",
-    "n": "Siapkan daftar peserta."
-   },
-   {
-    "s": "05:15",
-    "e": "06:00",
-    "c": "tilawati",
-    "t": "Tilawati: setoran pagi",
-    "n": "Bicara pelan dan hemat tenaga. Bawa botol air di meja untuk setelah Maghrib, bukan untuk diminum sekarang."
-   },
-   {
-    "s": "06:00",
-    "e": "06:30",
-    "c": "energi",
-    "t": "Mandi, bersiap & cek pesan singkat",
-    "n": "Tanpa sarapan hari ini (puasa). Cek pesan maksimal 10 menit."
-   },
-   {
-    "s": "06:30",
-    "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
-   },
-   {
-    "s": "07:30",
-    "e": "09:00",
-    "c": "deep",
-    "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
-   },
-   {
-    "s": "09:00",
-    "e": "09:10",
-    "c": "energi",
-    "t": "Jeda segar anti-kantuk",
-    "n": "Berdiri, wudhu atau cuci muka dengan air dingin, dekat jendela atau di luar 3 menit. Tanpa minum karena puasa."
-   },
-   {
-    "s": "09:10",
-    "e": "10:00",
-    "c": "deep",
-    "t": "Deep work, sesi 2",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
-   },
-   {
-    "s": "10:00",
-    "e": "10:10",
-    "c": "energi",
-    "t": "Peregangan ringan",
-    "n": "Hanya peregangan dan jalan. Tidak ada latihan."
-   },
-   {
-    "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil. Bawa laptop, charger, dan perlengkapan adik."
-   },
-   {
-    "s": "10:25",
-    "e": "11:00",
-    "c": "keluarga",
-    "t": "Berangkat, antar adik therapy",
-    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek."
-   },
-   {
-    "s": "11:00",
-    "e": "11:36",
-    "c": "deep",
-    "t": "Menunggu adik therapy: deep work atau kerja ringan",
-    "n": "Pilih sesuai suasana tempat tunggu: tenang berarti deep work, ramai berarti balas pesan, admin, lamaran kerja."
-   },
-   {
-    "s": "11:36",
-    "e": "11:46",
-    "c": "ibadah",
-    "t": "Sholat Dzuhur",
-    "n": "Dzuhur masuk 11:36, boleh sampai Ashar 15:01."
-   },
-   {
-    "s": "11:46",
-    "e": "12:11",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
-   },
-   {
-    "s": "12:11",
-    "e": "12:45",
-    "c": "keluarga",
-    "t": "Pulang dari therapy (+ jemput Faruq jika giliran)",
-    "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
-   },
-   {
-    "s": "12:45",
-    "e": "13:00",
-    "c": "energi",
-    "t": "Istirahat tenang & wudhu (tanpa makan)",
-    "n": "Waktu makan siang digantikan istirahat. Duduk tenang, jauhi layar dan bau makanan."
-   },
-   {
-    "s": "13:00",
-    "e": "13:30",
-    "c": "energi",
-    "t": "Qailulah 30 menit (puasa)",
-    "n": "Pasang alarm. Tidur siang membantu menjaga tenaga di hari puasa."
-   },
-   {
-    "s": "13:30",
-    "e": "15:01",
-    "c": "kerja",
-    "t": "Kerja sesi 2",
-    "n": "Revisi, lanjutan pekerjaan pagi, riset."
-   },
-   {
-    "s": "15:01",
-    "e": "15:13",
-    "c": "ibadah",
-    "t": "Sholat Ashar",
-    "n": "Ashar masuk 15:01."
-   },
-   {
-    "s": "15:13",
-    "e": "17:51",
-    "c": "keluarga",
-    "t": "Waktu bersama anak",
-    "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda."
-   },
-   {
-    "s": "17:51",
-    "e": "18:16",
-    "c": "ibadah",
-    "t": "Berbuka (kurma + air), sholat Maghrib",
-    "n": "Maghrib masuk 17:51. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar."
-   },
-   {
-    "s": "18:16",
-    "e": "19:00",
-    "c": "ibadah",
-    "t": "Makan malam & Isya berjamaah",
-    "n": "Isya masuk 19:06. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap."
-   },
-   {
-    "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "20:45",
-    "e": "21:15",
-    "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
-   },
-   {
-    "s": "21:15",
-    "e": "21:30",
-    "c": "energi",
-    "t": "Bersiap tidur",
-    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
-   },
-   {
-    "s": "21:30",
-    "e": "21:45",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam",
-    "n": ""
-   },
-   {
-    "s": "21:45",
-    "e": "04:00",
-    "c": "energi",
-    "t": "Tidur",
-    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
-   }
-  ],
-  "2027-01-08": [
-   {
-    "s": "04:00",
-    "e": "04:30",
-    "c": "ibadah",
-    "t": "Bangun & sholat Subuh",
-    "n": "Subuh masuk 03:55 (Imsak 03:40). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:15."
-   },
-   {
-    "s": "04:30",
-    "e": "05:00",
-    "c": "ringan",
-    "t": "Tilawah pribadi & dzikir pagi",
-    "n": "Tanpa setoran pagi hari ini, jadi tilawah dilakukan untuk diri sendiri."
-   },
-   {
-    "s": "05:00",
-    "e": "06:00",
-    "c": "deep",
-    "t": "Deep work pagi (awal)",
-    "n": "Blok tambahan karena Tilawati pagi hanya Rabu, Kamis, dan Sabtu. HP senyap. Kalau masih mengantuk, kerjakan yang ringan dulu: outline atau riset."
-   },
-   {
-    "s": "06:00",
-    "e": "06:20",
-    "c": "energi",
-    "t": "Sarapan + cek pesan singkat",
-    "n": "Sarapan berprotein, lihat Panduan: Menu. Cek pesan maksimal 5 menit."
-   },
-   {
-    "s": "06:20",
-    "e": "06:30",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah sarapan",
-    "n": "Jalan ringan dan peregangan bahu serta leher. Tidak perlu berkeringat."
-   },
-   {
-    "s": "06:30",
-    "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
-   },
-   {
-    "s": "07:30",
-    "e": "08:45",
-    "c": "deep",
-    "t": "Deep work (75 menit)",
-    "n": "Pilih tugas kecil yang selesai dalam 75 menit."
-   },
-   {
-    "s": "08:45",
-    "e": "09:00",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka, ganti baju, panaskan mobil, siapkan bawaan."
-   },
-   {
-    "s": "09:00",
-    "e": "10:30",
-    "c": "keluarga",
-    "t": "Jemput Nuha, Fatimah & Faruq (pulang 09.30 & 10.00)",
-    "n": "Paling lambat berangkat 09.10. Satu perjalanan: Faruq menunggu di sekolah sambil bermain sampai Nuha dan Fatimah pulang 09.30, lalu pulang bersama."
-   },
-   {
-    "s": "10:30",
-    "e": "10:55",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
-   },
-   {
-    "s": "10:55",
-    "e": "11:15",
-    "c": "ibadah",
-    "t": "Mandi & bersiap sholat Jumat",
-    "n": "Bisa disambi membaca Al-Kahfi."
-   },
-   {
-    "s": "11:15",
-    "e": "12:30",
-    "c": "ibadah",
-    "t": "Sholat Jumat",
-    "n": ""
-   },
-   {
-    "s": "12:30",
-    "e": "12:50",
-    "c": "energi",
-    "t": "Makan siang",
-    "n": "Porsi sedang."
-   },
-   {
-    "s": "12:50",
-    "e": "13:00",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah makan siang",
-    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
-   },
-   {
-    "s": "13:00",
-    "e": "13:20",
-    "c": "energi",
-    "t": "Qailulah 20 menit",
-    "n": "Pasang alarm."
-   },
-   {
-    "s": "13:25",
-    "e": "15:01",
-    "c": "kerja",
-    "t": "Kerja sesi 2",
-    "n": "Revisi atau lanjutan pekerjaan pagi."
-   },
-   {
-    "s": "15:01",
-    "e": "15:10",
-    "c": "ibadah",
-    "t": "Sholat Ashar di rumah",
-    "n": "Ashar masuk 15:01."
-   },
-   {
-    "s": "15:10",
-    "e": "15:15",
-    "c": "keluarga",
-    "t": "Siapkan anak & perlengkapan renang",
-    "n": ""
-   },
-   {
-    "s": "15:15",
-    "e": "15:45",
-    "c": "keluarga",
-    "t": "Berangkat antar les renang",
-    "n": ""
-   },
-   {
-    "s": "15:45",
-    "e": "15:55",
-    "c": "ringan",
-    "t": "Pulang ke rumah",
-    "n": "Langsung pulang, tidak ke rumah orang tua. Ganti baju olahraga dan siapkan air minum."
-   },
-   {
-    "s": "15:55",
-    "e": "16:40",
-    "c": "energi",
-    "t": "Latihan di rumah",
-    "n": "Buka pelacak Latihan Taufiq dan ikuti urutannya: pemanasan, latihan inti, pendinginan."
-   },
-   {
-    "s": "16:40",
-    "e": "16:50",
-    "c": "energi",
-    "t": "Mandi cepat & berangkat jemput",
-    "n": "Mandi singkat, ganti baju, bawa handuk dan baju bersih untuk anak-anak."
-   },
-   {
-    "s": "16:50",
-    "e": "17:51",
-    "c": "keluarga",
-    "t": "Jemput les, bantu anak bersih-bersih, pulang",
-    "n": ""
-   },
-   {
-    "s": "17:51",
-    "e": "19:15",
-    "c": "ibadah",
-    "t": "Maghrib, makan malam, Isya berjamaah",
-    "n": "Maghrib 17:51, Isya 19:06. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
-   },
-   {
-    "s": "19:15",
-    "e": "19:30",
-    "c": "ringan",
-    "t": "Peregangan setelah makan malam",
-    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
-   },
-   {
-    "s": "19:30",
-    "e": "20:15",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam",
-    "n": ""
-   },
-   {
-    "s": "20:15",
-    "e": "20:35",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "20:35",
-    "e": "21:05",
-    "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "Tilawah 20–30 menit. Rencanakan blok panjang hari Sabtu: satu hasil besar."
-   },
-   {
-    "s": "21:05",
-    "e": "21:30",
-    "c": "keluarga",
-    "t": "Waktu keluarga & santai",
-    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
-   },
-   {
-    "s": "21:30",
-    "e": "21:45",
-    "c": "energi",
-    "t": "Bersiap tidur",
-    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
-   },
-   {
-    "s": "21:45",
-    "e": "04:00",
-    "c": "energi",
-    "t": "Tidur",
-    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
-   }
-  ],
-  "2027-01-09": [
-   {
-    "s": "04:00",
-    "e": "04:30",
-    "c": "ibadah",
-    "t": "Bangun & sholat Subuh",
-    "n": "Subuh masuk 03:55 (Imsak 03:40). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:15."
-   },
-   {
-    "s": "04:30",
-    "e": "05:15",
-    "c": "ringan",
-    "t": "Tilawah pribadi & siapkan setoran",
-    "n": "Tilawah dan siapkan daftar peserta."
-   },
-   {
-    "s": "05:15",
-    "e": "05:30",
-    "c": "tilawati",
-    "t": "Tilawati: setoran pagi",
-    "n": ""
-   },
-   {
-    "s": "05:30",
-    "e": "06:30",
-    "c": "deep",
-    "t": "Deep work blok 1",
-    "n": "Tidak ada Tilawati pagi. Kalau ada pendampingan ujian Tilawati (biasanya 05.30–06.00), lanjutkan deep work setelahnya."
-   },
-   {
-    "s": "06:30",
-    "e": "07:30",
-    "c": "energi",
-    "t": "Sarapan & antar sekolah (jika giliran)",
-    "n": ""
-   },
-   {
-    "s": "07:30",
-    "e": "09:15",
-    "c": "deep",
-    "t": "Deep work blok 2",
-    "n": "Lanjutkan target besar pekan ini."
-   },
-   {
-    "s": "09:15",
-    "e": "09:30",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, ganti baju, panaskan mobil, siapkan bawaan."
-   },
-   {
-    "s": "09:30",
-    "e": "10:30",
-    "c": "keluarga",
-    "t": "Jemput anak pertama (pulang 10.00)",
-    "n": "Kalau dijemput ibu atau kakeknya, lanjutkan kerja sampai 10.30."
-   },
-   {
-    "s": "10:30",
-    "e": "10:45",
-    "c": "energi",
-    "t": "Jeda & minum",
-    "n": ""
-   },
-   {
-    "s": "10:45",
-    "e": "12:30",
-    "c": "keluarga",
-    "t": "Jemput dua anak (11.00) + jalan-jalan akhir pekan",
-    "n": "Jajan bersama atau jalan ke suatu tempat. Sholat Zuhur di masjid terdekat."
-   },
-   {
-    "s": "12:30",
-    "e": "12:50",
-    "c": "energi",
-    "t": "Makan siang",
-    "n": ""
-   },
-   {
-    "s": "12:50",
-    "e": "13:00",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah makan siang",
-    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
-   },
-   {
-    "s": "13:00",
-    "e": "13:20",
-    "c": "energi",
-    "t": "Qailulah 20 menit",
-    "n": ""
-   },
-   {
-    "s": "13:30",
-    "e": "13:55",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
-   },
-   {
-    "s": "13:55",
-    "e": "15:01",
-    "c": "kerja",
-    "t": "Kerja sesi 2 atau review pekan",
-    "n": "Rapikan file, kirim progres ke klien. Kalau ada ujian Tilawati (sekitar 14.00–15.00), sesi ini dipendekkan."
-   },
-   {
-    "s": "15:01",
-    "e": "15:13",
-    "c": "ibadah",
-    "t": "Sholat Ashar",
-    "n": "Ashar masuk 15:01."
-   },
-   {
-    "s": "15:13",
-    "e": "16:00",
-    "c": "keluarga",
-    "t": "Santai bersama keluarga, bersiap",
-    "n": ""
-   },
-   {
-    "s": "16:00",
-    "e": "17:52",
-    "c": "ibadah",
-    "t": "Kumpul & tausiah pekanan bersama teman",
-    "n": ""
-   },
-   {
-    "s": "17:52",
-    "e": "19:15",
-    "c": "ibadah",
-    "t": "Maghrib, makan malam, Isya berjamaah",
-    "n": "Maghrib 17:52, Isya 19:07. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
-   },
-   {
-    "s": "19:15",
-    "e": "19:30",
-    "c": "ringan",
-    "t": "Peregangan setelah makan malam",
-    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
-   },
-   {
-    "s": "19:30",
-    "e": "20:00",
-    "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "Malam tanpa setoran: tilawah lebih panjang dan tenang."
-   },
-   {
-    "s": "20:00",
-    "e": "20:30",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "20:30",
-    "e": "21:15",
-    "c": "keluarga",
-    "t": "Waktu keluarga & santai",
-    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
-   },
-   {
-    "s": "21:15",
-    "e": "21:30",
-    "c": "energi",
-    "t": "Bersiap tidur",
-    "n": "Siapkan baju dan tas besok, gosok gigi, HP dijauhkan dari tempat tidur."
-   },
-   {
-    "s": "21:30",
-    "e": "04:00",
-    "c": "energi",
-    "t": "Tidur",
-    "n": "Laptop tidak dibuka lagi. Pekerjaan yang tersisa pindah ke blok pagi besok."
-   }
-  ],
-  "2027-01-10": [
-   {
-    "s": "04:00",
-    "e": "04:30",
-    "c": "ibadah",
-    "t": "Bangun & sholat Subuh",
-    "n": "Subuh masuk 03:56 (Imsak 03:41). Sholat dilakukan setelah bangun, masih dalam waktu sampai terbit 05:16."
-   },
-   {
-    "s": "04:30",
-    "e": "05:15",
-    "c": "energi",
-    "t": "Joging pagi setelah Subuh",
-    "n": "Kebiasaan Ahad pagi, apa pun jadwal Ahad lainnya. Pelan dan konsisten, bukan cepat."
-   },
-   {
-    "s": "05:15",
-    "e": "05:40",
-    "c": "ringan",
-    "t": "Tilawah pribadi",
-    "n": "Tanpa setoran pagi hari ini."
-   },
-   {
-    "s": "05:40",
-    "e": "06:00",
-    "c": "energi",
-    "t": "Sarapan ringan & siap-siap",
-    "n": "Minum air, sarapan ringan, lalu siapkan anak untuk les renang."
-   },
-   {
-    "s": "06:00",
-    "e": "06:15",
-    "c": "keluarga",
-    "t": "Siapkan anak untuk les renang",
-    "n": ""
-   },
-   {
-    "s": "06:15",
-    "e": "06:30",
-    "c": "keluarga",
-    "t": "Berangkat les renang",
-    "n": ""
-   },
-   {
-    "s": "06:30",
-    "e": "07:15",
-    "c": "ringan",
-    "t": "Menunggu les renang: baca atau istirahat",
-    "n": "Kalau Ahad dipakai untuk workout, kerjakan di sini (antara les renang sebelum menjemput) dan catat di pelacak Latihan. Kalau tidak, cukup tilawah atau istirahat."
-   },
-   {
-    "s": "07:15",
-    "e": "07:40",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
-   },
-   {
-    "s": "07:40",
-    "e": "08:00",
-    "c": "ringan",
-    "t": "Tilawah & rencana pekan",
-    "n": "Tulis 3 hasil utama untuk pekan depan."
-   },
-   {
-    "s": "08:00",
-    "e": "08:45",
-    "c": "keluarga",
-    "t": "Jemput, bantu bersih-bersih, santai di rumah kakek-nenek",
-    "n": ""
-   },
-   {
-    "s": "08:45",
-    "e": "11:37",
-    "c": "keluarga",
-    "t": "Bersih-bersih rumah atau jalan-jalan keluarga",
-    "n": "Hari tanpa deep work. Istirahat juga hak diri."
-   },
-   {
-    "s": "11:37",
-    "e": "11:52",
-    "c": "ibadah",
-    "t": "Sholat Zuhur",
-    "n": ""
-   },
-   {
-    "s": "11:52",
-    "e": "12:45",
-    "c": "energi",
-    "t": "Makan siang",
-    "n": ""
-   },
-   {
-    "s": "12:45",
-    "e": "13:00",
-    "c": "energi",
-    "t": "Jalan & peregangan setelah makan siang",
-    "n": "Jalan santai dulu, baru rebahan untuk Qailulah. Membantu melawan kantuk setelah makan."
-   },
-   {
-    "s": "13:00",
-    "e": "13:30",
-    "c": "energi",
-    "t": "Qailulah",
-    "n": "Boleh sedikit lebih panjang di hari libur."
-   },
-   {
-    "s": "13:30",
-    "e": "15:02",
-    "c": "keluarga",
-    "t": "Waktu bebas: istirahat atau keluarga",
-    "n": ""
-   },
-   {
-    "s": "15:02",
-    "e": "15:14",
-    "c": "ibadah",
-    "t": "Sholat Ashar",
-    "n": "Ashar masuk 15:02."
-   },
-   {
-    "s": "15:14",
-    "e": "17:52",
-    "c": "keluarga",
-    "t": "Waktu sore bersama keluarga",
-    "n": ""
-   },
-   {
-    "s": "17:52",
-    "e": "19:15",
-    "c": "ibadah",
-    "t": "Maghrib, makan malam, Isya berjamaah",
-    "n": "Maghrib 17:52, Isya 19:07. Kalau makan malam sebelum Maghrib, ada bonus waktu tilawah sebelum Isya."
-   },
-   {
-    "s": "19:15",
-    "e": "19:30",
-    "c": "ringan",
-    "t": "Peregangan setelah makan malam",
-    "n": "Gerakan pelan untuk melepas tegang setelah seharian. Bukan olahraga. Cahaya terang dan tetap berdiri atau berjalan membantu melawan kantuk setelah Maghrib."
-   },
-   {
-    "s": "19:30",
-    "e": "20:00",
-    "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "Tulis 3 hasil utama untuk pekan depan, dan satu target utama besok."
-   },
-   {
-    "s": "20:00",
-    "e": "20:30",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 2",
-    "n": ""
-   },
-   {
-    "s": "20:30",
-    "e": "21:00",
-    "c": "keluarga",
-    "t": "Waktu keluarga & santai",
-    "n": "Tanpa laptop. Waktu untuk istri dan anak-anak."
-   },
-   {
-    "s": "21:00",
-    "e": "21:30",
-    "c": "energi",
-    "t": "Siapkan sahur & alarm",
-    "n": "Siapkan kurma, air, dan menu sahur sederhana. Pasang alarm 03:15. Besok puasa sunnah."
-   },
-   {
-    "s": "21:30",
-    "e": "21:45",
-    "c": "tilawati",
-    "t": "Tilawati: setoran malam",
-    "n": ""
-   },
-   {
-    "s": "21:45",
-    "e": "03:15",
-    "c": "energi",
-    "t": "Tidur",
-    "n": "Bangun 03:15 untuk sahur. Tidur lebih awal malam ini dan ganti dengan Qailulah besok."
-   }
-  ],
-  "2027-01-11": [
-   {
-    "s": "03:15",
-    "e": "03:42",
-    "c": "energi",
-    "t": "Sahur",
-    "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:42."
-   },
-   {
-    "s": "03:42",
-    "e": "03:57",
-    "c": "ibadah",
-    "t": "Imsak: berhenti makan & minum",
-    "n": "Imsak 03:42. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:57, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah."
-   },
-   {
-    "s": "03:57",
-    "e": "04:22",
-    "c": "ibadah",
-    "t": "Sholat Subuh",
-    "n": "Subuh masuk 03:57. Puasa sunnah dimulai."
-   },
-   {
-    "s": "04:22",
-    "e": "04:45",
-    "c": "ringan",
-    "t": "Tilawah pribadi & dzikir pagi",
-    "n": "Tenang dan pelan. Hemat tenaga untuk hari puasa."
-   },
-   {
-    "s": "04:45",
-    "e": "05:45",
-    "c": "energi",
-    "t": "Tidur singkat (opsional)",
-    "n": "Bangun sahur lebih awal, jadi tidur lagi sebentar membantu. Pasang alarm 05.45."
-   },
-   {
-    "s": "05:45",
-    "e": "06:30",
-    "c": "energi",
-    "t": "Mandi, bersiap & cek pesan singkat",
-    "n": "Tanpa sarapan hari ini (puasa). Cek pesan maksimal 10 menit."
-   },
-   {
-    "s": "06:30",
-    "e": "07:30",
-    "c": "keluarga",
-    "t": "Antar sekolah (jika giliran)",
-    "n": "Kalau anak diantar kakek atau ibunya, mulai deep work jam 06.30."
-   },
-   {
-    "s": "07:30",
-    "e": "09:00",
-    "c": "deep",
-    "t": "Deep work",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
-   },
-   {
-    "s": "09:00",
-    "e": "09:10",
-    "c": "energi",
-    "t": "Jeda segar anti-kantuk",
-    "n": "Berdiri, wudhu atau cuci muka dengan air dingin, dekat jendela atau di luar 3 menit. Tanpa minum karena puasa."
-   },
-   {
-    "s": "09:10",
-    "e": "10:00",
-    "c": "deep",
-    "t": "Deep work, sesi 2",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
-   },
-   {
-    "s": "10:00",
-    "e": "10:10",
-    "c": "energi",
-    "t": "Peregangan ringan",
-    "n": "Hanya peregangan dan jalan. Tidak ada latihan."
-   },
-   {
-    "s": "10:10",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Bersiap berangkat",
-    "n": "Toilet, cuci muka atau wudhu, ganti baju, panaskan mobil, siapkan bawaan: HP, dompet, kunci, air minum, mushaf atau HP berisi Al-Qur'an."
-   },
-   {
-    "s": "10:25",
-    "e": "11:15",
-    "c": "keluarga",
-    "t": "Berangkat, jemput Nuha (pulang 11.00)",
-    "n": "Berangkat paling lambat 10.30."
-   },
-   {
-    "s": "11:15",
-    "e": "11:37",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "11:37",
-    "e": "11:47",
-    "c": "ibadah",
-    "t": "Sholat Dzuhur",
-    "n": "Dzuhur masuk 11:37, boleh sampai Ashar 15:02."
-   },
-   {
-    "s": "11:47",
-    "e": "12:12",
-    "c": "belajar",
-    "t": "Belajar bahasa Inggris, sesi 1 (Duolingo + shadowing)",
-    "n": ""
-   },
-   {
-    "s": "12:12",
-    "e": "12:15",
-    "c": "ringan",
-    "t": "Menunggu di rumah orang tua",
-    "n": "Jemput Fatimah 11.30. Isi waktu: sholat Zuhur, tilawah, balas pesan klien, admin, lamaran kerja."
-   },
-   {
-    "s": "12:15",
-    "e": "12:45",
-    "c": "keluarga",
-    "t": "Jemput Faruq & pulang (jika giliran)",
-    "n": "Faruq pulang 12.15. Kalau bukan giliran Anda, pulang bersama anak lain dan lanjutkan kerja."
-   },
-   {
-    "s": "12:45",
-    "e": "13:00",
-    "c": "energi",
-    "t": "Istirahat tenang & wudhu (tanpa makan)",
-    "n": "Waktu makan siang digantikan istirahat. Duduk tenang, jauhi layar dan bau makanan."
-   },
-   {
-    "s": "13:00",
-    "e": "13:30",
-    "c": "energi",
-    "t": "Qailulah 30 menit (puasa)",
-    "n": "Pasang alarm. Tidur siang membantu menjaga tenaga di hari puasa."
-   },
-   {
-    "s": "13:30",
-    "e": "15:02",
-    "c": "kerja",
-    "t": "Kerja sesi 2",
-    "n": "Revisi, lanjutan pekerjaan pagi, riset."
-   },
-   {
-    "s": "15:02",
-    "e": "15:14",
-    "c": "ibadah",
-    "t": "Sholat Ashar",
-    "n": "Ashar masuk 15:02."
-   },
-   {
-    "s": "15:14",
-    "e": "17:52",
-    "c": "keluarga",
-    "t": "Waktu bersama anak",
-    "n": "Main aktif: sepeda, bola, jalan sore. Sekaligus jadi olahraga Anda."
-   },
-   {
-    "s": "17:52",
-    "e": "18:17",
-    "c": "ibadah",
-    "t": "Berbuka (kurma + air), sholat Maghrib",
-    "n": "Maghrib masuk 17:52. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar."
-   },
-   {
-    "s": "18:17",
-    "e": "19:15",
-    "c": "ibadah",
-    "t": "Makan malam & Isya berjamaah",
-    "n": "Isya masuk 19:07. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap."
    },
    {
     "s": "19:15",
