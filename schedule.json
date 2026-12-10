@@ -8762,32 +8762,25 @@
   ],
   "2026-12-10": [
    {
-    "s": "03:05",
-    "e": "03:30",
-    "c": "energi",
-    "t": "Sahur",
-    "n": "Bangun, minum air dulu, lalu makan sahur: karbohidrat kompleks, protein, dan air 2 gelas. Berhenti makan saat Imsak 03:30."
-   },
-   {
     "s": "03:30",
     "e": "03:40",
-    "c": "ibadah",
-    "t": "Imsak: berhenti makan & minum",
-    "n": "Imsak 03:30. Masih boleh minum seteguk dengan hati-hati sampai Subuh 03:40, setelah itu berhenti sama sekali. Gunakan untuk wudhu dan sholat sunnah."
+    "c": "energi",
+    "t": "Bangun, minum air & wudhu",
+    "n": "Tidak puasa hari ini, jadi tidak perlu sahur."
    },
    {
     "s": "03:40",
     "e": "04:05",
     "c": "ibadah",
     "t": "Sholat Subuh",
-    "n": "Subuh masuk 03:40. Puasa sunnah dimulai."
+    "n": "Subuh masuk 03:40."
    },
    {
     "s": "04:05",
     "e": "04:45",
     "c": "ringan",
     "t": "Tilawah pribadi & dzikir pagi",
-    "n": "Tenang dan pelan. Hemat tenaga untuk hari puasa."
+    "n": "Tenang dan pelan."
    },
    {
     "s": "04:45",
@@ -8808,14 +8801,14 @@
     "e": "06:00",
     "c": "tilawati",
     "t": "Tilawati: setoran pagi",
-    "n": "Bicara pelan dan hemat tenaga. Bawa botol air di meja untuk setelah Maghrib, bukan untuk diminum sekarang."
+    "n": "Bawa botol air di meja."
    },
    {
     "s": "06:00",
     "e": "06:30",
     "c": "energi",
-    "t": "Mandi, bersiap & cek pesan singkat",
-    "n": "Tanpa sarapan hari ini (puasa). Cek pesan maksimal 10 menit."
+    "t": "Mandi, sarapan & cek pesan singkat",
+    "n": "Sarapan dulu, cek pesan maksimal 10 menit."
    },
    {
     "s": "06:30",
@@ -8836,70 +8829,56 @@
     "e": "09:10",
     "c": "energi",
     "t": "Jeda segar anti-kantuk",
-    "n": "Berdiri, wudhu atau cuci muka dengan air dingin, dekat jendela atau di luar 3 menit. Tanpa minum karena puasa."
+    "n": "Berdiri, cuci muka dengan air dingin, dekat jendela atau di luar 3 menit."
    },
    {
     "s": "09:10",
-    "e": "09:40",
+    "e": "10:40",
     "c": "deep",
     "t": "Deep work, sesi 2",
-    "n": "Satu target utama yang dipilih tadi malam. HP senyap, tanpa chat dan email."
+    "n": "Lanjutkan target utama. Berhenti 10.40 untuk bersiap menjemput."
    },
    {
-    "s": "09:40",
-    "e": "10:25",
-    "c": "keluarga",
-    "t": "Berangkat, jemput Faruq (pulang 10.00, jika giliran)",
-    "n": "Kalau bukan giliran Anda, lanjutkan deep work sampai 10.25."
-   },
-   {
-    "s": "10:25",
+    "s": "10:40",
     "e": "11:00",
     "c": "keluarga",
-    "t": "Berangkat, antar adik therapy",
-    "n": "Berangkat paling lambat 10.30. Nuha dan Fatimah dijemput kakek."
+    "t": "Bersiap & berangkat jemput Nuha",
+    "n": "Tidak ada terapi dan tidak menjemput Faruq hari ini."
    },
    {
     "s": "11:00",
-    "e": "11:40",
+    "e": "11:20",
     "c": "keluarga",
-    "t": "Antar Nuha & Fatimah pulang dari tempat terapi",
-    "n": "Kakek membawa Nuha dan Fatimah ke tempat terapi sekitar 11.00. Antar mereka pulang, lalu kembali ke tempat terapi sekitar 11.40."
+    "t": "Jemput Nuha",
+    "n": "Jemput Nuha jam 11.00."
    },
    {
-    "s": "11:40",
-    "e": "11:50",
+    "s": "11:20",
+    "e": "12:00",
+    "c": "keluarga",
+    "t": "Beli kebutuhan bersama Nuha, lalu pulang",
+    "n": "Belanja kebutuhan yang masih kurang. Target sampai di rumah sekitar 12.00."
+   },
+   {
+    "s": "12:00",
+    "e": "12:20",
     "c": "ibadah",
     "t": "Sholat Dzuhur",
     "n": "Dzuhur masuk 11:22, boleh sampai Ashar 14:48."
    },
    {
-    "s": "11:50",
-    "e": "12:00",
-    "c": "ringan",
-    "t": "Menunggu adik therapy",
-    "n": "Waktu tunggu singkat: balas pesan atau istirahat."
-   },
-   {
-    "s": "12:00",
-    "e": "12:45",
-    "c": "keluarga",
-    "t": "Pulang dari therapy",
-    "n": "Tiba di rumah sekitar 12.30, atau 12.45 kalau menjemput Faruq (pulang 12.15)."
-   },
-   {
-    "s": "12:45",
+    "s": "12:20",
     "e": "13:00",
     "c": "energi",
-    "t": "Istirahat tenang & wudhu (tanpa makan)",
-    "n": "Waktu makan siang digantikan istirahat. Duduk tenang, jauhi layar dan bau makanan."
+    "t": "Makan siang & istirahat",
+    "n": "Tidak puasa hari ini."
    },
    {
     "s": "13:00",
     "e": "13:30",
     "c": "energi",
-    "t": "Qailulah 30 menit (puasa)",
-    "n": "Pasang alarm. Tidur siang membantu menjaga tenaga di hari puasa."
+    "t": "Qailulah 30 menit",
+    "n": "Pasang alarm."
    },
    {
     "s": "13:30",
@@ -8933,15 +8912,15 @@
     "s": "17:38",
     "e": "18:03",
     "c": "ibadah",
-    "t": "Berbuka (kurma + air), sholat Maghrib",
-    "n": "Maghrib masuk 17:38. Batalkan puasa dengan 3 kurma dan air, sholat Maghrib, lalu istirahat sebentar sebelum makan besar."
+    "t": "Sholat Maghrib",
+    "n": "Maghrib masuk 17:38."
    },
    {
     "s": "18:03",
     "e": "19:00",
     "c": "ibadah",
     "t": "Makan malam & Isya berjamaah",
-    "n": "Isya masuk 18:53. Makan pelan: sayur, protein, karbohidrat secukupnya. Cairan 2–3 gelas bertahap."
+    "n": "Isya masuk 18:53. Makan pelan: sayur, protein, karbohidrat secukupnya."
    },
    {
     "s": "19:00",
