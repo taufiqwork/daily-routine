@@ -2349,16 +2349,7 @@
     },
     {
      "s": "19:00",
-     "e": "20:15",
-     "c": "ibadah",
-     "t": "Mengisi kelas fiqih",
-     "n": "Rutin setiap Kamis malam, 19.00–20.15.",
-     "d": [],
-     "p": []
-    },
-    {
-     "s": "20:15",
-     "e": "20:45",
+     "e": "19:30",
      "c": "belajar",
      "t": "Belajar bahasa Inggris, sesi 2",
      "n": "",
@@ -2374,8 +2365,8 @@
      ]
     },
     {
-     "s": "20:45",
-     "e": "21:15",
+     "s": "19:30",
+     "e": "20:00",
      "c": "ringan",
      "t": "Tilawah pribadi + rencana besok",
      "n": "20 menit tilawah, 10 menit menulis satu target utama besok.",
@@ -2388,6 +2379,22 @@
      "p": [
       "Tulis dalam satu kalimat: 'Jam 10 besok saya sudah menyelesaikan ...'.",
       "Jangan membuka pekerjaan baru."
+     ]
+    },
+    {
+     "s": "20:00",
+     "e": "21:15",
+     "c": "ibadah",
+     "t": "Kajian wajib",
+     "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15.",
+     "d": [
+      "Kajian wajib setiap Kamis malam, mulai pukul 20.00 sampai sekitar 21.15.",
+      "Siapkan buku catatan dan pulpen."
+     ],
+     "p": [
+      "Sholat Isya dulu sebelum berangkat.",
+      "Berangkat dengan waktu cukup supaya tidak terlambat.",
+      "Setelah pulang langsung bersiap tidur, tidak membuka laptop."
      ]
     },
     {
@@ -8924,24 +8931,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
-    "t": "Tilawah pribadi + rencana besok",
-    "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+    "t": "Tilawah pribadi",
+    "n": "Tilawah tenang sebelum berangkat kajian."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
@@ -10429,24 +10436,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
     "t": "Tilawah pribadi + rencana besok",
     "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
@@ -11899,24 +11906,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
     "t": "Tilawah pribadi + rencana besok",
     "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
@@ -13362,24 +13369,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
     "t": "Tilawah pribadi + rencana besok",
     "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
@@ -14867,24 +14874,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
     "t": "Tilawah pribadi + rencana besok",
     "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
@@ -16379,24 +16386,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
     "t": "Tilawah pribadi + rencana besok",
     "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
@@ -17891,24 +17898,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
     "t": "Tilawah pribadi + rencana besok",
     "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
@@ -19403,24 +19410,24 @@
    },
    {
     "s": "19:00",
-    "e": "20:15",
-    "c": "ibadah",
-    "t": "Mengisi kelas fiqih",
-    "n": "Rutin setiap Kamis malam, 19.00–20.15."
-   },
-   {
-    "s": "20:15",
-    "e": "20:45",
+    "e": "19:30",
     "c": "belajar",
     "t": "Belajar bahasa Inggris, sesi 2",
     "n": ""
    },
    {
-    "s": "20:45",
-    "e": "21:15",
+    "s": "19:30",
+    "e": "20:00",
     "c": "ringan",
     "t": "Tilawah pribadi + rencana besok",
     "n": "20 menit tilawah, 10 menit menulis satu target utama besok."
+   },
+   {
+    "s": "20:00",
+    "e": "21:15",
+    "c": "ibadah",
+    "t": "Kajian wajib",
+    "n": "Wajib hadir setiap Kamis malam, mulai 20.00 sampai sekitar 21.15."
    },
    {
     "s": "21:15",
